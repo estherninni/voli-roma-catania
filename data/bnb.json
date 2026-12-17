@@ -1,0 +1,44 @@
+{
+  "nota": "Voti e prezzi vanno verificati sul sito di prenotazione. Aggiungi le strutture nell'elenco 'strutture' (vedi README).",
+  "zone": {
+    "catania-san-gregorio": {
+      "titolo": "B&B a San Gregorio di Catania",
+      "quando": "Dove dormire all'arrivo a Catania (tratta Roma → Catania)",
+      "cerca": {
+        "Booking (voto 8+, dal più economico)": "https://www.booking.com/searchresults.it.html?ss=San+Gregorio+di+Catania&nflt=review_score%3D80&order=price",
+        "Google Maps": "https://www.google.com/maps/search/?api=1&query=B%26B+San+Gregorio+di+Catania",
+        "Elenco B&B economici": "https://www.bed-and-breakfast.it/en/budget-bb-san-gregorio-di-catania"
+      },
+      "strutture": [
+        {
+          "nome": "B&B Aloisio",
+          "voto": null,
+          "recensioni": null,
+          "prezzo_notte": null,
+          "note": "Compare tra i risultati per San Gregorio di Catania. Voto e prezzo da verificare.",
+          "link": "https://in.hotels.com/ho510600/b-b-aloisio-san-gregorio-di-catania-italy",
+          "verificato": false
+        },
+        {
+          "nome": "B&B I Mori",
+          "voto": null,
+          "recensioni": null,
+          "prezzo_notte": null,
+          "note": "Compare tra i risultati per San Gregorio di Catania. Voto e prezzo da verificare.",
+          "link": "https://it.hotels.com/ho3242366912",
+          "verificato": false
+        }
+      ]
+    },
+    "roma-piazza-bologna": {
+      "titolo": "B&B in zona Piazza Bologna, Roma",
+      "quando": "Dove dormire all'arrivo a Roma (tratta Catania → Roma)",
+      "cerca": {
+        "Booking (voto 8+, dal più economico)": "https://www.booking.com/searchresults.it.html?ss=Piazza+Bologna%2C+Roma&nflt=review_score%3D80&order=price",
+        "Google Maps": "https://www.google.com/maps/search/?api=1&query=B%26B+Piazza+Bologna+Roma",
+        "Elenco B&B economici": "https://www.bed-and-breakfast.it/en/budget-bb-piazza-bologna-roma"
+      },
+      "strutture": []
+    }
+  }
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voli Roma–Catania: prezzi e B&amp;B</title>
+  <meta name="description" content="Prezzi dei voli Roma Fiumicino – Catania e ritorno, calendario colorato, statistiche per periodo e B&B consigliati.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top" aria-label="Voli Roma–Catania">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 13.5 21 4l-4 16-5.5-5-3 3.5v-5.5L21 4"/></svg>
+        <span>Roma<b>⇄</b>Catania</span>
+      </a>
+      <nav aria-label="Sezioni">
+        <a href="#panoramica">Panoramica</a>
+        <a href="#calendario">Calendario</a>
+        <a href="#statistiche">Statistiche</a>
+        <a href="#bnb">B&amp;B</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Quando conviene volare<br>tra Roma e Catania?</h1>
+        <p class="lead">Prezzi dei voli per tutto l'anno, con i periodi più economici in verde e quelli più cari in rosso. Ryanair e Wizz Air in evidenza.</p>
+
+        <div class="controls">
+          <div class="field">
+            <span class="label" id="lbl-rotta">Tratta</span>
+            <div class="seg" role="group" aria-labelledby="lbl-rotta" id="rotta">
+              <button type="button" data-rotta="FCO-CTA" aria-pressed="true">Roma FCO → Catania</button>
+              <button type="button" data-rotta="CTA-FCO" aria-pressed="false">Catania → Roma FCO</button>
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="compagnia">Compagnia</label>
+            <select id="compagnia"></select>
+          </div>
+        </div>
+        <p class="meta" id="meta" aria-live="polite"></p>
+        <div class="alert" id="alert" hidden></div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-label="Riepilogo">
+      <div class="kpi" id="kpi"></div>
+    </section>
+
+    <section class="wrap block" id="panoramica">
+      <div class="head">
+        <h2>Panoramica dell'anno</h2>
+        <p>Prezzo medio per mese (tariffa più bassa di ogni giorno). Tocca un mese per aprirlo nel calendario. La freccia indica la variazione rispetto al mese precedente.</p>
+      </div>
+      <div class="card">
+        <div class="months" id="mesi"></div>
+        <ul class="legend" id="legenda-mesi" aria-label="Legenda colori"></ul>
+      </div>
+    </section>
+
+    <section class="wrap block" id="calendario">
+      <div class="head">
+        <h2 id="cal-titolo">Calendario</h2>
+        <p>Per ogni giorno il prezzo più basso trovato. I colori dipendono dai prezzi di questa tratta nell'intero anno.</p>
+      </div>
+      <div class="card">
+        <div class="cal-nav">
+          <button type="button" class="icon-btn" id="prev" aria-label="Mese precedente">‹</button>
+          <strong id="cal-mese"></strong>
+          <button type="button" class="icon-btn" id="next" aria-label="Mese successivo">›</button>
+        </div>
+        <div class="cal" id="cal" role="grid"></div>
+        <ul class="legend" id="legenda" aria-label="Legenda colori"></ul>
+        <div class="detail" id="dettaglio" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="wrap block" id="statistiche">
+      <div class="head">
+        <h2>Statistiche</h2>
+        <p>Quando i prezzi salgono e quando scendono.</p>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <h3>Giorno della settimana</h3>
+          <p class="sub">Prezzo medio per giorno di partenza</p>
+          <div id="settimana"></div>
+        </div>
+        <div class="card">
+          <h3>Andamento dei prezzi nel tempo</h3>
+          <p class="sub" id="trend-sub"></p>
+          <div id="trend"></div>
+        </div>
+      </div>
+      <div class="card spaced">
+        <h3>I giorni più economici</h3>
+        <p class="sub">Le 8 date con il prezzo più basso</p>
+        <ol class="best" id="best"></ol>
+      </div>
+    </section>
+
+    <section class="wrap block" id="bnb">
+      <div class="head">
+        <h2 id="bnb-titolo">B&amp;B consigliati</h2>
+        <p id="bnb-quando"></p>
+      </div>
+      <div class="card">
+        <div class="bnb-grid" id="bnb-lista"></div>
+        <div class="bnb-search" id="bnb-cerca"></div>
+        <p class="note" id="bnb-nota"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>I prezzi sono indicativi e cambiano di continuo: controlla sempre il sito della compagnia prima di prenotare.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

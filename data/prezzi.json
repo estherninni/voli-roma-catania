@@ -1,0 +1,3423 @@
+{
+ "aggiornato": "2026-12-15T06:00:00",
+ "valuta": "EUR",
+ "esempio": true,
+ "fonte": "Dati di esempio generati automaticamente",
+ "tratte": {
+  "FCO-CTA": {
+   "giorni": {
+    "2026-12-16": {
+     "Ryanair": 61,
+     "Wizz Air": 61,
+     "ITA Airways": 104
+    },
+    "2026-12-17": {
+     "Ryanair": 62,
+     "Wizz Air": 67,
+     "ITA Airways": 87
+    },
+    "2026-12-18": {
+     "Ryanair": 85,
+     "Wizz Air": 104,
+     "ITA Airways": 150
+    },
+    "2026-12-19": {
+     "Ryanair": 70,
+     "Wizz Air": 76,
+     "ITA Airways": 102
+    },
+    "2026-12-20": {
+     "Ryanair": 130,
+     "ITA Airways": 234
+    },
+    "2026-12-21": {
+     "Ryanair": 127,
+     "ITA Airways": 187
+    },
+    "2026-12-22": {
+     "Ryanair": 95,
+     "Wizz Air": 93,
+     "ITA Airways": 137
+    },
+    "2026-12-23": {
+     "Ryanair": 105,
+     "Wizz Air": 86,
+     "ITA Airways": 147
+    },
+    "2026-12-24": {
+     "Ryanair": 108,
+     "Wizz Air": 102,
+     "ITA Airways": 147
+    },
+    "2026-12-25": {
+     "Ryanair": 142,
+     "Wizz Air": 124,
+     "ITA Airways": 216
+    },
+    "2026-12-26": {
+     "Ryanair": 99,
+     "Wizz Air": 130,
+     "ITA Airways": 175
+    },
+    "2026-12-27": {
+     "Ryanair": 163,
+     "Wizz Air": 171,
+     "ITA Airways": 193
+    },
+    "2026-12-28": {
+     "Ryanair": 103,
+     "Wizz Air": 126,
+     "ITA Airways": 174
+    },
+    "2026-12-29": {
+     "Ryanair": 68,
+     "Wizz Air": 85,
+     "ITA Airways": 124
+    },
+    "2026-12-30": {
+     "Ryanair": 75,
+     "Wizz Air": 79,
+     "ITA Airways": 132
+    },
+    "2026-12-31": {
+     "Ryanair": 84,
+     "ITA Airways": 130
+    },
+    "2027-01-01": {
+     "Ryanair": 65,
+     "ITA Airways": 90
+    },
+    "2027-01-02": {
+     "Ryanair": 58,
+     "ITA Airways": 79
+    },
+    "2027-01-03": {
+     "Ryanair": 61,
+     "Wizz Air": 70,
+     "ITA Airways": 88
+    },
+    "2027-01-04": {
+     "Ryanair": 55,
+     "Wizz Air": 47,
+     "ITA Airways": 72
+    },
+    "2027-01-05": {
+     "Ryanair": 37,
+     "Wizz Air": 45,
+     "ITA Airways": 70
+    },
+    "2027-01-06": {
+     "Ryanair": 37,
+     "Wizz Air": 51,
+     "ITA Airways": 53
+    },
+    "2027-01-07": {
+     "Ryanair": 29,
+     "Wizz Air": 33,
+     "ITA Airways": 46
+    },
+    "2027-01-08": {
+     "Ryanair": 47,
+     "ITA Airways": 66
+    },
+    "2027-01-09": {
+     "Ryanair": 30,
+     "Wizz Air": 40,
+     "ITA Airways": 44
+    },
+    "2027-01-10": {
+     "Ryanair": 36,
+     "Wizz Air": 47,
+     "ITA Airways": 55
+    },
+    "2027-01-11": {
+     "Ryanair": 33,
+     "ITA Airways": 47
+    },
+    "2027-01-12": {
+     "Ryanair": 31,
+     "Wizz Air": 29,
+     "ITA Airways": 44
+    },
+    "2027-01-13": {
+     "Wizz Air": 28,
+     "ITA Airways": 34
+    },
+    "2027-01-14": {
+     "Ryanair": 31,
+     "Wizz Air": 32,
+     "ITA Airways": 52
+    },
+    "2027-01-15": {
+     "Ryanair": 40,
+     "Wizz Air": 37,
+     "ITA Airways": 60
+    },
+    "2027-01-16": {
+     "Ryanair": 38,
+     "Wizz Air": 31,
+     "ITA Airways": 44
+    },
+    "2027-01-17": {
+     "Ryanair": 38,
+     "Wizz Air": 42,
+     "ITA Airways": 63
+    },
+    "2027-01-18": {
+     "Ryanair": 34,
+     "Wizz Air": 30,
+     "ITA Airways": 49
+    },
+    "2027-01-19": {
+     "Ryanair": 23,
+     "ITA Airways": 42
+    },
+    "2027-01-20": {
+     "Ryanair": 27,
+     "Wizz Air": 29,
+     "ITA Airways": 37
+    },
+    "2027-01-21": {
+     "Ryanair": 30,
+     "Wizz Air": 29,
+     "ITA Airways": 48
+    },
+    "2027-01-22": {
+     "Ryanair": 44,
+     "Wizz Air": 40,
+     "ITA Airways": 54
+    },
+    "2027-01-23": {
+     "Ryanair": 33,
+     "Wizz Air": 38,
+     "ITA Airways": 49
+    },
+    "2027-01-24": {
+     "Wizz Air": 42,
+     "ITA Airways": 56
+    },
+    "2027-01-25": {
+     "Ryanair": 33,
+     "Wizz Air": 28,
+     "ITA Airways": 46
+    },
+    "2027-01-26": {
+     "Ryanair": 29,
+     "Wizz Air": 31,
+     "ITA Airways": 33
+    },
+    "2027-01-27": {
+     "Ryanair": 31,
+     "Wizz Air": 30,
+     "ITA Airways": 39
+    },
+    "2027-01-28": {
+     "Ryanair": 35,
+     "Wizz Air": 30,
+     "ITA Airways": 45
+    },
+    "2027-01-29": {
+     "Ryanair": 39,
+     "ITA Airways": 63
+    },
+    "2027-01-30": {
+     "Ryanair": 29,
+     "Wizz Air": 37,
+     "ITA Airways": 47
+    },
+    "2027-01-31": {
+     "Ryanair": 47,
+     "ITA Airways": 60
+    },
+    "2027-02-01": {
+     "Ryanair": 26,
+     "Wizz Air": 32,
+     "ITA Airways": 40
+    },
+    "2027-02-02": {
+     "Ryanair": 22,
+     "Wizz Air": 23,
+     "ITA Airways": 36
+    },
+    "2027-02-03": {
+     "Wizz Air": 27,
+     "ITA Airways": 40
+    },
+    "2027-02-04": {
+     "Ryanair": 31,
+     "Wizz Air": 35,
+     "ITA Airways": 48
+    },
+    "2027-02-05": {
+     "Ryanair": 38,
+     "ITA Airways": 54
+    },
+    "2027-02-06": {
+     "ITA Airways": 47
+    },
+    "2027-02-07": {
+     "Ryanair": 42,
+     "ITA Airways": 66
+    },
+    "2027-02-08": {
+     "Ryanair": 35,
+     "Wizz Air": 32,
+     "ITA Airways": 43
+    },
+    "2027-02-09": {
+     "Ryanair": 29,
+     "Wizz Air": 31,
+     "ITA Airways": 33
+    },
+    "2027-02-10": {
+     "Ryanair": 26,
+     "ITA Airways": 34
+    },
+    "2027-02-11": {
+     "Ryanair": 33,
+     "ITA Airways": 42
+    },
+    "2027-02-12": {
+     "Ryanair": 36,
+     "Wizz Air": 41,
+     "ITA Airways": 55
+    },
+    "2027-02-13": {
+     "Ryanair": 28,
+     "Wizz Air": 27,
+     "ITA Airways": 48
+    },
+    "2027-02-14": {
+     "Ryanair": 44,
+     "ITA Airways": 66
+    },
+    "2027-02-15": {
+     "Ryanair": 33,
+     "Wizz Air": 29,
+     "ITA Airways": 38
+    },
+    "2027-02-16": {
+     "Ryanair": 23,
+     "Wizz Air": 31,
+     "ITA Airways": 36
+    },
+    "2027-02-17": {
+     "Ryanair": 26,
+     "Wizz Air": 28,
+     "ITA Airways": 40
+    },
+    "2027-02-18": {
+     "Ryanair": 33,
+     "Wizz Air": 30,
+     "ITA Airways": 35
+    },
+    "2027-02-19": {
+     "Ryanair": 39,
+     "Wizz Air": 35,
+     "ITA Airways": 49
+    },
+    "2027-02-20": {
+     "Ryanair": 28,
+     "Wizz Air": 35,
+     "ITA Airways": 42
+    },
+    "2027-02-21": {
+     "Ryanair": 42,
+     "Wizz Air": 37,
+     "ITA Airways": 48
+    },
+    "2027-02-22": {
+     "Ryanair": 35,
+     "ITA Airways": 43
+    },
+    "2027-02-23": {
+     "Ryanair": 24,
+     "Wizz Air": 28,
+     "ITA Airways": 36
+    },
+    "2027-02-24": {
+     "Ryanair": 22,
+     "ITA Airways": 43
+    },
+    "2027-02-25": {
+     "Ryanair": 27,
+     "Wizz Air": 35,
+     "ITA Airways": 41
+    },
+    "2027-02-26": {
+     "ITA Airways": 52
+    },
+    "2027-02-27": {
+     "Ryanair": 31,
+     "Wizz Air": 33,
+     "ITA Airways": 46
+    },
+    "2027-02-28": {
+     "Ryanair": 41,
+     "Wizz Air": 34,
+     "ITA Airways": 60
+    },
+    "2027-03-01": {
+     "ITA Airways": 47
+    },
+    "2027-03-02": {
+     "Ryanair": 26,
+     "Wizz Air": 37,
+     "ITA Airways": 38
+    },
+    "2027-03-03": {
+     "Ryanair": 33,
+     "Wizz Air": 30,
+     "ITA Airways": 45
+    },
+    "2027-03-04": {
+     "Ryanair": 31,
+     "Wizz Air": 41,
+     "ITA Airways": 47
+    },
+    "2027-03-05": {
+     "Ryanair": 52,
+     "Wizz Air": 44,
+     "ITA Airways": 68
+    },
+    "2027-03-06": {
+     "Ryanair": 34,
+     "Wizz Air": 44,
+     "ITA Airways": 63
+    },
+    "2027-03-07": {
+     "Ryanair": 50,
+     "Wizz Air": 42,
+     "ITA Airways": 61
+    },
+    "2027-03-08": {
+     "Ryanair": 32,
+     "Wizz Air": 32,
+     "ITA Airways": 53
+    },
+    "2027-03-09": {
+     "Ryanair": 26,
+     "ITA Airways": 47
+    },
+    "2027-03-10": {
+     "Ryanair": 33,
+     "Wizz Air": 37,
+     "ITA Airways": 43
+    },
+    "2027-03-11": {
+     "Ryanair": 35,
+     "Wizz Air": 40,
+     "ITA Airways": 52
+    },
+    "2027-03-12": {
+     "Ryanair": 44,
+     "Wizz Air": 43,
+     "ITA Airways": 67
+    },
+    "2027-03-13": {
+     "Ryanair": 42,
+     "Wizz Air": 33,
+     "ITA Airways": 56
+    },
+    "2027-03-14": {
+     "Wizz Air": 52,
+     "ITA Airways": 66
+    },
+    "2027-03-15": {
+     "Ryanair": 32,
+     "Wizz Air": 34,
+     "ITA Airways": 58
+    },
+    "2027-03-16": {
+     "Ryanair": 33,
+     "Wizz Air": 31,
+     "ITA Airways": 49
+    },
+    "2027-03-17": {
+     "Ryanair": 36,
+     "ITA Airways": 45
+    },
+    "2027-03-18": {
+     "Ryanair": 37,
+     "Wizz Air": 31,
+     "ITA Airways": 45
+    },
+    "2027-03-19": {
+     "Ryanair": 52,
+     "Wizz Air": 42,
+     "ITA Airways": 64
+    },
+    "2027-03-20": {
+     "Ryanair": 36,
+     "Wizz Air": 41,
+     "ITA Airways": 50
+    },
+    "2027-03-21": {
+     "Ryanair": 43,
+     "Wizz Air": 43,
+     "ITA Airways": 66
+    },
+    "2027-03-22": {
+     "Ryanair": 35,
+     "Wizz Air": 39,
+     "ITA Airways": 50
+    },
+    "2027-03-23": {
+     "Ryanair": 26,
+     "Wizz Air": 35,
+     "ITA Airways": 52
+    },
+    "2027-03-24": {
+     "Ryanair": 37,
+     "Wizz Air": 48,
+     "ITA Airways": 59
+    },
+    "2027-03-25": {
+     "Ryanair": 46,
+     "Wizz Air": 49,
+     "ITA Airways": 75
+    },
+    "2027-03-26": {
+     "Ryanair": 70,
+     "Wizz Air": 60,
+     "ITA Airways": 97
+    },
+    "2027-03-27": {
+     "Ryanair": 63,
+     "Wizz Air": 56,
+     "ITA Airways": 68
+    },
+    "2027-03-28": {
+     "Ryanair": 62,
+     "Wizz Air": 72,
+     "ITA Airways": 91
+    },
+    "2027-03-29": {
+     "Ryanair": 53,
+     "Wizz Air": 60,
+     "ITA Airways": 85
+    },
+    "2027-03-30": {
+     "Ryanair": 49,
+     "Wizz Air": 49,
+     "ITA Airways": 57
+    },
+    "2027-03-31": {
+     "Ryanair": 47,
+     "Wizz Air": 38,
+     "ITA Airways": 65
+    },
+    "2027-04-01": {
+     "Ryanair": 72,
+     "Wizz Air": 80,
+     "ITA Airways": 83
+    },
+    "2027-04-02": {
+     "Ryanair": 90,
+     "Wizz Air": 102,
+     "ITA Airways": 121
+    },
+    "2027-04-03": {
+     "Wizz Air": 79,
+     "ITA Airways": 104
+    },
+    "2027-04-04": {
+     "Ryanair": 91,
+     "Wizz Air": 93,
+     "ITA Airways": 129
+    },
+    "2027-04-05": {
+     "Ryanair": 64,
+     "Wizz Air": 86,
+     "ITA Airways": 93
+    },
+    "2027-04-06": {
+     "Ryanair": 46,
+     "Wizz Air": 49,
+     "ITA Airways": 59
+    },
+    "2027-04-07": {
+     "Ryanair": 36,
+     "ITA Airways": 56
+    },
+    "2027-04-08": {
+     "Ryanair": 44,
+     "Wizz Air": 55,
+     "ITA Airways": 69
+    },
+    "2027-04-09": {
+     "Ryanair": 66,
+     "Wizz Air": 54,
+     "ITA Airways": 101
+    },
+    "2027-04-10": {
+     "Wizz Air": 55,
+     "ITA Airways": 71
+    },
+    "2027-04-11": {
+     "Ryanair": 66,
+     "Wizz Air": 70,
+     "ITA Airways": 84
+    },
+    "2027-04-12": {
+     "Ryanair": 48,
+     "ITA Airways": 69
+    },
+    "2027-04-13": {
+     "Ryanair": 35,
+     "Wizz Air": 44,
+     "ITA Airways": 52
+    },
+    "2027-04-14": {
+     "Ryanair": 39,
+     "Wizz Air": 42,
+     "ITA Airways": 61
+    },
+    "2027-04-15": {
+     "Ryanair": 47,
+     "ITA Airways": 75
+    },
+    "2027-04-16": {
+     "Ryanair": 69,
+     "Wizz Air": 54,
+     "ITA Airways": 87
+    },
+    "2027-04-17": {
+     "Ryanair": 56,
+     "Wizz Air": 52,
+     "ITA Airways": 66
+    },
+    "2027-04-18": {
+     "Ryanair": 67,
+     "Wizz Air": 77,
+     "ITA Airways": 82
+    },
+    "2027-04-19": {
+     "Ryanair": 44,
+     "ITA Airways": 61
+    },
+    "2027-04-20": {
+     "Ryanair": 47,
+     "Wizz Air": 43,
+     "ITA Airways": 51
+    },
+    "2027-04-21": {
+     "Ryanair": 38,
+     "ITA Airways": 59
+    },
+    "2027-04-22": {
+     "Ryanair": 41,
+     "Wizz Air": 44,
+     "ITA Airways": 77
+    },
+    "2027-04-23": {
+     "Ryanair": 85,
+     "ITA Airways": 124
+    },
+    "2027-04-24": {
+     "Ryanair": 61,
+     "Wizz Air": 56,
+     "ITA Airways": 86
+    },
+    "2027-04-25": {
+     "Ryanair": 88,
+     "ITA Airways": 133
+    },
+    "2027-04-26": {
+     "Ryanair": 71,
+     "Wizz Air": 54,
+     "ITA Airways": 87
+    },
+    "2027-04-27": {
+     "Ryanair": 44,
+     "Wizz Air": 49,
+     "ITA Airways": 61
+    },
+    "2027-04-28": {
+     "Ryanair": 42,
+     "Wizz Air": 42,
+     "ITA Airways": 52
+    },
+    "2027-04-29": {
+     "Ryanair": 48,
+     "Wizz Air": 42,
+     "ITA Airways": 60
+    },
+    "2027-04-30": {
+     "Ryanair": 73,
+     "Wizz Air": 78,
+     "ITA Airways": 103
+    },
+    "2027-05-01": {
+     "Ryanair": 60,
+     "ITA Airways": 98
+    },
+    "2027-05-02": {
+     "Ryanair": 70,
+     "Wizz Air": 85,
+     "ITA Airways": 106
+    },
+    "2027-05-03": {
+     "ITA Airways": 72
+    },
+    "2027-05-04": {
+     "Ryanair": 39,
+     "Wizz Air": 35,
+     "ITA Airways": 60
+    },
+    "2027-05-05": {
+     "Ryanair": 42,
+     "ITA Airways": 52
+    },
+    "2027-05-06": {
+     "Ryanair": 52,
+     "Wizz Air": 52,
+     "ITA Airways": 76
+    },
+    "2027-05-07": {
+     "Ryanair": 56,
+     "ITA Airways": 86
+    },
+    "2027-05-08": {
+     "Wizz Air": 50,
+     "ITA Airways": 85
+    },
+    "2027-05-09": {
+     "Ryanair": 60,
+     "Wizz Air": 69,
+     "ITA Airways": 84
+    },
+    "2027-05-10": {
+     "Ryanair": 46,
+     "ITA Airways": 57
+    },
+    "2027-05-11": {
+     "Ryanair": 37,
+     "Wizz Air": 42,
+     "ITA Airways": 63
+    },
+    "2027-05-12": {
+     "Wizz Air": 37,
+     "ITA Airways": 49
+    },
+    "2027-05-13": {
+     "Ryanair": 45,
+     "Wizz Air": 41,
+     "ITA Airways": 73
+    },
+    "2027-05-14": {
+     "Ryanair": 57,
+     "Wizz Air": 64,
+     "ITA Airways": 73
+    },
+    "2027-05-15": {
+     "Ryanair": 57,
+     "ITA Airways": 80
+    },
+    "2027-05-16": {
+     "Ryanair": 67,
+     "Wizz Air": 60,
+     "ITA Airways": 102
+    },
+    "2027-05-17": {
+     "Ryanair": 47,
+     "Wizz Air": 49,
+     "ITA Airways": 64
+    },
+    "2027-05-18": {
+     "Ryanair": 47,
+     "Wizz Air": 48,
+     "ITA Airways": 60
+    },
+    "2027-05-19": {
+     "Ryanair": 40,
+     "Wizz Air": 39,
+     "ITA Airways": 65
+    },
+    "2027-05-20": {
+     "Ryanair": 48,
+     "Wizz Air": 49,
+     "ITA Airways": 76
+    },
+    "2027-05-21": {
+     "Ryanair": 69,
+     "Wizz Air": 62,
+     "ITA Airways": 83
+    },
+    "2027-05-22": {
+     "Ryanair": 57,
+     "Wizz Air": 51,
+     "ITA Airways": 63
+    },
+    "2027-05-23": {
+     "Ryanair": 56,
+     "Wizz Air": 58,
+     "ITA Airways": 87
+    },
+    "2027-05-24": {
+     "Ryanair": 54,
+     "Wizz Air": 55,
+     "ITA Airways": 64
+    },
+    "2027-05-25": {
+     "Ryanair": 46,
+     "Wizz Air": 46,
+     "ITA Airways": 61
+    },
+    "2027-05-26": {
+     "ITA Airways": 67
+    },
+    "2027-05-27": {
+     "Ryanair": 41,
+     "Wizz Air": 45,
+     "ITA Airways": 58
+    },
+    "2027-05-28": {
+     "Ryanair": 49,
+     "Wizz Air": 67,
+     "ITA Airways": 94
+    },
+    "2027-05-29": {
+     "Ryanair": 44,
+     "Wizz Air": 49,
+     "ITA Airways": 78
+    },
+    "2027-05-30": {
+     "Ryanair": 65,
+     "Wizz Air": 71,
+     "ITA Airways": 77
+    },
+    "2027-05-31": {
+     "Ryanair": 45,
+     "Wizz Air": 52,
+     "ITA Airways": 67
+    },
+    "2027-06-01": {
+     "Ryanair": 64,
+     "Wizz Air": 83,
+     "ITA Airways": 110
+    },
+    "2027-06-02": {
+     "ITA Airways": 97
+    },
+    "2027-06-03": {
+     "Ryanair": 89,
+     "Wizz Air": 77,
+     "ITA Airways": 118
+    },
+    "2027-06-04": {
+     "Ryanair": 83,
+     "Wizz Air": 77,
+     "ITA Airways": 115
+    },
+    "2027-06-05": {
+     "Wizz Air": 79,
+     "ITA Airways": 111
+    },
+    "2027-06-06": {
+     "Wizz Air": 87,
+     "ITA Airways": 123
+    },
+    "2027-06-07": {
+     "Ryanair": 72,
+     "Wizz Air": 60,
+     "ITA Airways": 110
+    },
+    "2027-06-08": {
+     "Ryanair": 57,
+     "Wizz Air": 64,
+     "ITA Airways": 67
+    },
+    "2027-06-09": {
+     "Ryanair": 49,
+     "ITA Airways": 85
+    },
+    "2027-06-10": {
+     "Ryanair": 65,
+     "Wizz Air": 65,
+     "ITA Airways": 102
+    },
+    "2027-06-11": {
+     "Ryanair": 67,
+     "ITA Airways": 119
+    },
+    "2027-06-12": {
+     "Ryanair": 65,
+     "Wizz Air": 59,
+     "ITA Airways": 84
+    },
+    "2027-06-13": {
+     "Ryanair": 72,
+     "Wizz Air": 88,
+     "ITA Airways": 143
+    },
+    "2027-06-14": {
+     "ITA Airways": 85
+    },
+    "2027-06-15": {
+     "Ryanair": 59,
+     "ITA Airways": 82
+    },
+    "2027-06-16": {
+     "Ryanair": 48,
+     "Wizz Air": 62,
+     "ITA Airways": 88
+    },
+    "2027-06-17": {
+     "Ryanair": 63,
+     "Wizz Air": 53,
+     "ITA Airways": 81
+    },
+    "2027-06-18": {
+     "Ryanair": 90,
+     "ITA Airways": 102
+    },
+    "2027-06-19": {
+     "Ryanair": 70,
+     "Wizz Air": 81,
+     "ITA Airways": 100
+    },
+    "2027-06-20": {
+     "Ryanair": 74,
+     "Wizz Air": 82,
+     "ITA Airways": 123
+    },
+    "2027-06-21": {
+     "Ryanair": 68,
+     "Wizz Air": 58,
+     "ITA Airways": 94
+    },
+    "2027-06-22": {
+     "Ryanair": 48,
+     "Wizz Air": 57,
+     "ITA Airways": 81
+    },
+    "2027-06-23": {
+     "Ryanair": 59,
+     "Wizz Air": 58,
+     "ITA Airways": 93
+    },
+    "2027-06-24": {
+     "Ryanair": 69,
+     "Wizz Air": 57,
+     "ITA Airways": 81
+    },
+    "2027-06-25": {
+     "Ryanair": 92,
+     "Wizz Air": 90,
+     "ITA Airways": 112
+    },
+    "2027-06-26": {
+     "Ryanair": 62,
+     "Wizz Air": 60,
+     "ITA Airways": 92
+    },
+    "2027-06-27": {
+     "Ryanair": 97,
+     "Wizz Air": 84,
+     "ITA Airways": 127
+    },
+    "2027-06-28": {
+     "Ryanair": 66,
+     "Wizz Air": 68,
+     "ITA Airways": 81
+    },
+    "2027-06-29": {
+     "Ryanair": 62,
+     "Wizz Air": 55,
+     "ITA Airways": 87
+    },
+    "2027-06-30": {
+     "Ryanair": 55,
+     "Wizz Air": 63,
+     "ITA Airways": 71
+    },
+    "2027-07-01": {
+     "Ryanair": 88,
+     "Wizz Air": 97,
+     "ITA Airways": 155
+    },
+    "2027-07-02": {
+     "Ryanair": 122,
+     "Wizz Air": 119,
+     "ITA Airways": 155
+    },
+    "2027-07-03": {
+     "Wizz Air": 110,
+     "ITA Airways": 154
+    },
+    "2027-07-04": {
+     "Ryanair": 139,
+     "Wizz Air": 117,
+     "ITA Airways": 200
+    },
+    "2027-07-05": {
+     "Ryanair": 111,
+     "Wizz Air": 94,
+     "ITA Airways": 146
+    },
+    "2027-07-06": {
+     "Ryanair": 75,
+     "Wizz Air": 75,
+     "ITA Airways": 113
+    },
+    "2027-07-07": {
+     "Ryanair": 72,
+     "Wizz Air": 102,
+     "ITA Airways": 110
+    },
+    "2027-07-08": {
+     "Ryanair": 108,
+     "Wizz Air": 91,
+     "ITA Airways": 147
+    },
+    "2027-07-09": {
+     "Ryanair": 135,
+     "ITA Airways": 206
+    },
+    "2027-07-10": {
+     "Wizz Air": 101,
+     "ITA Airways": 177
+    },
+    "2027-07-11": {
+     "Ryanair": 143,
+     "ITA Airways": 189
+    },
+    "2027-07-12": {
+     "Ryanair": 106,
+     "Wizz Air": 97,
+     "ITA Airways": 134
+    },
+    "2027-07-13": {
+     "Ryanair": 96,
+     "Wizz Air": 82,
+     "ITA Airways": 132
+    },
+    "2027-07-14": {
+     "ITA Airways": 131
+    },
+    "2027-07-15": {
+     "Ryanair": 108,
+     "Wizz Air": 82,
+     "ITA Airways": 155
+    },
+    "2027-07-16": {
+     "Wizz Air": 137,
+     "ITA Airways": 202
+    },
+    "2027-07-17": {
+     "Ryanair": 108,
+     "ITA Airways": 156
+    },
+    "2027-07-18": {
+     "ITA Airways": 186
+    },
+    "2027-07-19": {
+     "Ryanair": 101,
+     "Wizz Air": 97,
+     "ITA Airways": 123
+    },
+    "2027-07-20": {
+     "Ryanair": 90,
+     "ITA Airways": 105
+    },
+    "2027-07-21": {
+     "Ryanair": 88,
+     "Wizz Air": 93,
+     "ITA Airways": 108
+    },
+    "2027-07-22": {
+     "Ryanair": 103,
+     "Wizz Air": 113,
+     "ITA Airways": 149
+    },
+    "2027-07-23": {
+     "Ryanair": 121,
+     "Wizz Air": 115,
+     "ITA Airways": 157
+    },
+    "2027-07-24": {
+     "Ryanair": 107,
+     "Wizz Air": 94,
+     "ITA Airways": 129
+    },
+    "2027-07-25": {
+     "Ryanair": 111,
+     "Wizz Air": 151,
+     "ITA Airways": 181
+    },
+    "2027-07-26": {
+     "Ryanair": 100,
+     "Wizz Air": 102,
+     "ITA Airways": 135
+    },
+    "2027-07-27": {
+     "Wizz Air": 79,
+     "ITA Airways": 125
+    },
+    "2027-07-28": {
+     "Ryanair": 76,
+     "Wizz Air": 76,
+     "ITA Airways": 128
+    },
+    "2027-07-29": {
+     "Ryanair": 78,
+     "Wizz Air": 113,
+     "ITA Airways": 157
+    },
+    "2027-07-30": {
+     "Ryanair": 129,
+     "Wizz Air": 117,
+     "ITA Airways": 212
+    },
+    "2027-07-31": {
+     "Ryanair": 119,
+     "Wizz Air": 92,
+     "ITA Airways": 134
+    },
+    "2027-08-01": {
+     "Ryanair": 161,
+     "Wizz Air": 141,
+     "ITA Airways": 230
+    },
+    "2027-08-02": {
+     "Ryanair": 116,
+     "Wizz Air": 136,
+     "ITA Airways": 184
+    },
+    "2027-08-03": {
+     "Ryanair": 104,
+     "ITA Airways": 152
+    },
+    "2027-08-04": {
+     "Ryanair": 87,
+     "Wizz Air": 100,
+     "ITA Airways": 147
+    },
+    "2027-08-05": {
+     "Ryanair": 118,
+     "Wizz Air": 112,
+     "ITA Airways": 164
+    },
+    "2027-08-06": {
+     "Ryanair": 147,
+     "Wizz Air": 160,
+     "ITA Airways": 241
+    },
+    "2027-08-07": {
+     "Ryanair": 143,
+     "Wizz Air": 115,
+     "ITA Airways": 204
+    },
+    "2027-08-08": {
+     "Ryanair": 216,
+     "Wizz Air": 185,
+     "ITA Airways": 328
+    },
+    "2027-08-09": {
+     "Ryanair": 136,
+     "Wizz Air": 143,
+     "ITA Airways": 200
+    },
+    "2027-08-10": {
+     "Ryanair": 112,
+     "Wizz Air": 151,
+     "ITA Airways": 201
+    },
+    "2027-08-11": {
+     "Wizz Air": 118,
+     "ITA Airways": 211
+    },
+    "2027-08-12": {
+     "Ryanair": 128,
+     "Wizz Air": 124,
+     "ITA Airways": 235
+    },
+    "2027-08-13": {
+     "Ryanair": 195,
+     "Wizz Air": 206,
+     "ITA Airways": 313
+    },
+    "2027-08-14": {
+     "Ryanair": 152,
+     "ITA Airways": 205
+    },
+    "2027-08-15": {
+     "Ryanair": 199,
+     "Wizz Air": 230,
+     "ITA Airways": 258
+    },
+    "2027-08-16": {
+     "Ryanair": 142,
+     "Wizz Air": 153,
+     "ITA Airways": 219
+    },
+    "2027-08-17": {
+     "Ryanair": 138,
+     "Wizz Air": 116,
+     "ITA Airways": 184
+    },
+    "2027-08-18": {
+     "Ryanair": 142,
+     "Wizz Air": 120,
+     "ITA Airways": 207
+    },
+    "2027-08-19": {
+     "Ryanair": 127,
+     "Wizz Air": 150,
+     "ITA Airways": 221
+    },
+    "2027-08-20": {
+     "Ryanair": 153,
+     "Wizz Air": 217,
+     "ITA Airways": 309
+    },
+    "2027-08-21": {
+     "Wizz Air": 184,
+     "ITA Airways": 251
+    },
+    "2027-08-22": {
+     "Ryanair": 171,
+     "Wizz Air": 192,
+     "ITA Airways": 241
+    },
+    "2027-08-23": {
+     "Ryanair": 128,
+     "Wizz Air": 104,
+     "ITA Airways": 200
+    },
+    "2027-08-24": {
+     "Ryanair": 109,
+     "Wizz Air": 117,
+     "ITA Airways": 130
+    },
+    "2027-08-25": {
+     "Ryanair": 89,
+     "Wizz Air": 115,
+     "ITA Airways": 140
+    },
+    "2027-08-26": {
+     "Ryanair": 94,
+     "Wizz Air": 111,
+     "ITA Airways": 180
+    },
+    "2027-08-27": {
+     "Wizz Air": 150,
+     "ITA Airways": 219
+    },
+    "2027-08-28": {
+     "Ryanair": 120,
+     "Wizz Air": 130,
+     "ITA Airways": 169
+    },
+    "2027-08-29": {
+     "Ryanair": 178,
+     "Wizz Air": 184,
+     "ITA Airways": 252
+    },
+    "2027-08-30": {
+     "ITA Airways": 160
+    },
+    "2027-08-31": {
+     "Ryanair": 87,
+     "Wizz Air": 110,
+     "ITA Airways": 166
+    },
+    "2027-09-01": {
+     "Ryanair": 67,
+     "Wizz Air": 63,
+     "ITA Airways": 80
+    },
+    "2027-09-02": {
+     "Ryanair": 65,
+     "Wizz Air": 70,
+     "ITA Airways": 79
+    },
+    "2027-09-03": {
+     "Ryanair": 78,
+     "Wizz Air": 87,
+     "ITA Airways": 139
+    },
+    "2027-09-04": {
+     "Ryanair": 77,
+     "Wizz Air": 75,
+     "ITA Airways": 99
+    },
+    "2027-09-05": {
+     "Ryanair": 75,
+     "Wizz Air": 80,
+     "ITA Airways": 127
+    },
+    "2027-09-06": {
+     "Ryanair": 63,
+     "Wizz Air": 62,
+     "ITA Airways": 111
+    },
+    "2027-09-07": {
+     "Ryanair": 65,
+     "Wizz Air": 53,
+     "ITA Airways": 76
+    },
+    "2027-09-08": {
+     "Ryanair": 50,
+     "ITA Airways": 84
+    },
+    "2027-09-09": {
+     "Ryanair": 65,
+     "Wizz Air": 73,
+     "ITA Airways": 86
+    },
+    "2027-09-10": {
+     "Ryanair": 81,
+     "Wizz Air": 80,
+     "ITA Airways": 121
+    },
+    "2027-09-11": {
+     "Ryanair": 76,
+     "ITA Airways": 113
+    },
+    "2027-09-12": {
+     "Ryanair": 80,
+     "Wizz Air": 99,
+     "ITA Airways": 148
+    },
+    "2027-09-13": {
+     "Ryanair": 75,
+     "Wizz Air": 76,
+     "ITA Airways": 84
+    },
+    "2027-09-14": {
+     "Ryanair": 66,
+     "Wizz Air": 69,
+     "ITA Airways": 71
+    },
+    "2027-09-15": {
+     "Ryanair": 54,
+     "ITA Airways": 91
+    },
+    "2027-09-16": {
+     "Ryanair": 68,
+     "ITA Airways": 98
+    },
+    "2027-09-17": {
+     "Ryanair": 96,
+     "Wizz Air": 89,
+     "ITA Airways": 132
+    },
+    "2027-09-18": {
+     "Wizz Air": 77,
+     "ITA Airways": 122
+    },
+    "2027-09-19": {
+     "Ryanair": 91,
+     "Wizz Air": 83,
+     "ITA Airways": 112
+    },
+    "2027-09-20": {
+     "Ryanair": 65,
+     "Wizz Air": 78,
+     "ITA Airways": 113
+    },
+    "2027-09-21": {
+     "Ryanair": 55,
+     "ITA Airways": 98
+    },
+    "2027-09-22": {
+     "Ryanair": 64,
+     "ITA Airways": 82
+    },
+    "2027-09-23": {
+     "Ryanair": 67,
+     "Wizz Air": 78,
+     "ITA Airways": 87
+    },
+    "2027-09-24": {
+     "Ryanair": 91,
+     "ITA Airways": 111
+    },
+    "2027-09-25": {
+     "Ryanair": 70,
+     "Wizz Air": 81,
+     "ITA Airways": 100
+    },
+    "2027-09-26": {
+     "Ryanair": 87,
+     "Wizz Air": 91,
+     "ITA Airways": 126
+    },
+    "2027-09-27": {
+     "Wizz Air": 68,
+     "ITA Airways": 105
+    },
+    "2027-09-28": {
+     "Ryanair": 48,
+     "Wizz Air": 63,
+     "ITA Airways": 94
+    },
+    "2027-09-29": {
+     "Wizz Air": 53,
+     "ITA Airways": 85
+    },
+    "2027-09-30": {
+     "Ryanair": 72,
+     "Wizz Air": 75,
+     "ITA Airways": 84
+    },
+    "2027-10-01": {
+     "Ryanair": 54,
+     "Wizz Air": 69,
+     "ITA Airways": 104
+    },
+    "2027-10-02": {
+     "Ryanair": 49,
+     "ITA Airways": 83
+    },
+    "2027-10-03": {
+     "Ryanair": 69,
+     "Wizz Air": 72,
+     "ITA Airways": 96
+    },
+    "2027-10-04": {
+     "Ryanair": 53,
+     "ITA Airways": 79
+    },
+    "2027-10-05": {
+     "Ryanair": 45,
+     "Wizz Air": 47,
+     "ITA Airways": 65
+    },
+    "2027-10-06": {
+     "Ryanair": 40,
+     "Wizz Air": 50,
+     "ITA Airways": 52
+    },
+    "2027-10-07": {
+     "Ryanair": 43,
+     "ITA Airways": 58
+    },
+    "2027-10-08": {
+     "Ryanair": 67,
+     "Wizz Air": 57,
+     "ITA Airways": 88
+    },
+    "2027-10-09": {
+     "Ryanair": 55,
+     "Wizz Air": 53,
+     "ITA Airways": 80
+    },
+    "2027-10-10": {
+     "Ryanair": 70,
+     "ITA Airways": 109
+    },
+    "2027-10-11": {
+     "Ryanair": 56,
+     "ITA Airways": 64
+    },
+    "2027-10-12": {
+     "Ryanair": 46,
+     "Wizz Air": 47,
+     "ITA Airways": 52
+    },
+    "2027-10-13": {
+     "Ryanair": 38,
+     "Wizz Air": 41,
+     "ITA Airways": 72
+    },
+    "2027-10-14": {
+     "Ryanair": 53,
+     "ITA Airways": 57
+    },
+    "2027-10-15": {
+     "Ryanair": 68,
+     "Wizz Air": 74,
+     "ITA Airways": 85
+    },
+    "2027-10-16": {
+     "Ryanair": 47,
+     "Wizz Air": 47,
+     "ITA Airways": 65
+    },
+    "2027-10-17": {
+     "Ryanair": 66,
+     "Wizz Air": 74,
+     "ITA Airways": 81
+    },
+    "2027-10-18": {
+     "Ryanair": 48,
+     "ITA Airways": 71
+    },
+    "2027-10-19": {
+     "Ryanair": 44,
+     "Wizz Air": 47,
+     "ITA Airways": 55
+    },
+    "2027-10-20": {
+     "Ryanair": 35,
+     "ITA Airways": 70
+    },
+    "2027-10-21": {
+     "Ryanair": 41,
+     "Wizz Air": 49,
+     "ITA Airways": 73
+    },
+    "2027-10-22": {
+     "Ryanair": 54,
+     "Wizz Air": 73,
+     "ITA Airways": 78
+    },
+    "2027-10-23": {
+     "Ryanair": 54,
+     "Wizz Air": 50,
+     "ITA Airways": 65
+    },
+    "2027-10-24": {
+     "Ryanair": 65,
+     "ITA Airways": 79
+    },
+    "2027-10-25": {
+     "Wizz Air": 52,
+     "ITA Airways": 82
+    },
+    "2027-10-26": {
+     "Ryanair": 46,
+     "Wizz Air": 46,
+     "ITA Airways": 71
+    },
+    "2027-10-27": {
+     "Wizz Air": 44,
+     "ITA Airways": 68
+    },
+    "2027-10-28": {
+     "Ryanair": 49,
+     "Wizz Air": 41,
+     "ITA Airways": 62
+    },
+    "2027-10-29": {
+     "Ryanair": 51,
+     "Wizz Air": 62,
+     "ITA Airways": 77
+    },
+    "2027-10-30": {
+     "Ryanair": 58,
+     "ITA Airways": 79
+    },
+    "2027-10-31": {
+     "Ryanair": 73,
+     "Wizz Air": 59,
+     "ITA Airways": 102
+    },
+    "2027-11-01": {
+     "Ryanair": 41,
+     "Wizz Air": 44,
+     "ITA Airways": 59
+    },
+    "2027-11-02": {
+     "Ryanair": 40,
+     "ITA Airways": 59
+    },
+    "2027-11-03": {
+     "Ryanair": 32,
+     "Wizz Air": 37,
+     "ITA Airways": 51
+    },
+    "2027-11-04": {
+     "Ryanair": 39,
+     "Wizz Air": 30,
+     "ITA Airways": 55
+    },
+    "2027-11-05": {
+     "Ryanair": 38,
+     "Wizz Air": 40,
+     "ITA Airways": 72
+    },
+    "2027-11-06": {
+     "Ryanair": 41,
+     "ITA Airways": 49
+    },
+    "2027-11-07": {
+     "Ryanair": 50,
+     "Wizz Air": 42,
+     "ITA Airways": 58
+    },
+    "2027-11-08": {
+     "Ryanair": 34,
+     "Wizz Air": 36,
+     "ITA Airways": 55
+    },
+    "2027-11-09": {
+     "Ryanair": 26,
+     "Wizz Air": 32,
+     "ITA Airways": 39
+    },
+    "2027-11-10": {
+     "Ryanair": 35,
+     "ITA Airways": 45
+    },
+    "2027-11-11": {
+     "Ryanair": 39,
+     "Wizz Air": 34,
+     "ITA Airways": 51
+    },
+    "2027-11-12": {
+     "Ryanair": 42,
+     "Wizz Air": 39,
+     "ITA Airways": 61
+    },
+    "2027-11-13": {
+     "Ryanair": 32,
+     "Wizz Air": 40,
+     "ITA Airways": 54
+    },
+    "2027-11-14": {
+     "Ryanair": 51,
+     "ITA Airways": 71
+    },
+    "2027-11-15": {
+     "Ryanair": 34,
+     "Wizz Air": 34,
+     "ITA Airways": 53
+    },
+    "2027-11-16": {
+     "Ryanair": 28,
+     "Wizz Air": 37,
+     "ITA Airways": 48
+    },
+    "2027-11-17": {
+     "Ryanair": 28,
+     "ITA Airways": 48
+    },
+    "2027-11-18": {
+     "Ryanair": 29,
+     "Wizz Air": 31,
+     "ITA Airways": 50
+    },
+    "2027-11-19": {
+     "Ryanair": 49,
+     "ITA Airways": 67
+    },
+    "2027-11-20": {
+     "Ryanair": 37,
+     "Wizz Air": 41,
+     "ITA Airways": 52
+    },
+    "2027-11-21": {
+     "Ryanair": 45,
+     "ITA Airways": 70
+    },
+    "2027-11-22": {
+     "Ryanair": 41,
+     "ITA Airways": 53
+    },
+    "2027-11-23": {
+     "Ryanair": 30,
+     "Wizz Air": 29,
+     "ITA Airways": 44
+    },
+    "2027-11-24": {
+     "Ryanair": 28,
+     "Wizz Air": 37,
+     "ITA Airways": 43
+    },
+    "2027-11-25": {
+     "Ryanair": 28,
+     "Wizz Air": 39,
+     "ITA Airways": 45
+    },
+    "2027-11-26": {
+     "Wizz Air": 54,
+     "ITA Airways": 59
+    },
+    "2027-11-27": {
+     "Ryanair": 34,
+     "Wizz Air": 37,
+     "ITA Airways": 55
+    },
+    "2027-11-28": {
+     "Ryanair": 50,
+     "Wizz Air": 41,
+     "ITA Airways": 77
+    },
+    "2027-11-29": {
+     "Ryanair": 37,
+     "ITA Airways": 46
+    },
+    "2027-11-30": {
+     "Wizz Air": 37,
+     "ITA Airways": 44
+    },
+    "2027-12-01": {
+     "Ryanair": 44,
+     "Wizz Air": 47,
+     "ITA Airways": 69
+    },
+    "2027-12-02": {
+     "Ryanair": 49,
+     "Wizz Air": 55,
+     "ITA Airways": 69
+    },
+    "2027-12-03": {
+     "Ryanair": 83,
+     "Wizz Air": 82,
+     "ITA Airways": 96
+    },
+    "2027-12-04": {
+     "Ryanair": 62,
+     "Wizz Air": 56,
+     "ITA Airways": 78
+    },
+    "2027-12-05": {
+     "Wizz Air": 90,
+     "ITA Airways": 130
+    },
+    "2027-12-06": {
+     "Ryanair": 50,
+     "ITA Airways": 99
+    },
+    "2027-12-07": {
+     "Ryanair": 60,
+     "Wizz Air": 67,
+     "ITA Airways": 75
+    },
+    "2027-12-08": {
+     "Ryanair": 68,
+     "Wizz Air": 65,
+     "ITA Airways": 95
+    },
+    "2027-12-09": {
+     "Ryanair": 46,
+     "ITA Airways": 76
+    },
+    "2027-12-10": {
+     "Ryanair": 83,
+     "Wizz Air": 79,
+     "ITA Airways": 121
+    },
+    "2027-12-11": {
+     "Ryanair": 60,
+     "Wizz Air": 71,
+     "ITA Airways": 105
+    },
+    "2027-12-12": {
+     "Ryanair": 82,
+     "Wizz Air": 84,
+     "ITA Airways": 130
+    },
+    "2027-12-13": {
+     "Ryanair": 62,
+     "Wizz Air": 66,
+     "ITA Airways": 77
+    },
+    "2027-12-14": {
+     "Ryanair": 42,
+     "ITA Airways": 65
+    },
+    "2027-12-15": {
+     "Ryanair": 41,
+     "Wizz Air": 57,
+     "ITA Airways": 62
+    }
+   }
+  },
+  "CTA-FCO": {
+   "giorni": {
+    "2026-12-16": {
+     "Ryanair": 58,
+     "Wizz Air": 57,
+     "ITA Airways": 78
+    },
+    "2026-12-17": {
+     "Ryanair": 63,
+     "Wizz Air": 74,
+     "ITA Airways": 105
+    },
+    "2026-12-18": {
+     "Ryanair": 100,
+     "Wizz Air": 89,
+     "ITA Airways": 119
+    },
+    "2026-12-19": {
+     "Ryanair": 67,
+     "Wizz Air": 72,
+     "ITA Airways": 108
+    },
+    "2026-12-20": {
+     "Ryanair": 170,
+     "Wizz Air": 139,
+     "ITA Airways": 206
+    },
+    "2026-12-21": {
+     "Ryanair": 121,
+     "Wizz Air": 117,
+     "ITA Airways": 171
+    },
+    "2026-12-22": {
+     "Ryanair": 96,
+     "Wizz Air": 87,
+     "ITA Airways": 164
+    },
+    "2026-12-23": {
+     "Ryanair": 84,
+     "Wizz Air": 84,
+     "ITA Airways": 133
+    },
+    "2026-12-24": {
+     "Ryanair": 124,
+     "Wizz Air": 110,
+     "ITA Airways": 149
+    },
+    "2026-12-25": {
+     "Ryanair": 152,
+     "Wizz Air": 138,
+     "ITA Airways": 196
+    },
+    "2026-12-26": {
+     "Ryanair": 105,
+     "Wizz Air": 111,
+     "ITA Airways": 142
+    },
+    "2026-12-27": {
+     "Ryanair": 145,
+     "Wizz Air": 185,
+     "ITA Airways": 228
+    },
+    "2026-12-28": {
+     "Wizz Air": 135,
+     "ITA Airways": 166
+    },
+    "2026-12-29": {
+     "Ryanair": 77,
+     "Wizz Air": 69,
+     "ITA Airways": 120
+    },
+    "2026-12-30": {
+     "Ryanair": 90,
+     "Wizz Air": 70,
+     "ITA Airways": 113
+    },
+    "2026-12-31": {
+     "Ryanair": 82,
+     "Wizz Air": 92,
+     "ITA Airways": 128
+    },
+    "2027-01-01": {
+     "Ryanair": 70,
+     "Wizz Air": 57,
+     "ITA Airways": 88
+    },
+    "2027-01-02": {
+     "Wizz Air": 58,
+     "ITA Airways": 74
+    },
+    "2027-01-03": {
+     "Ryanair": 59,
+     "Wizz Air": 67,
+     "ITA Airways": 97
+    },
+    "2027-01-04": {
+     "Ryanair": 51,
+     "Wizz Air": 57,
+     "ITA Airways": 89
+    },
+    "2027-01-05": {
+     "Ryanair": 48,
+     "Wizz Air": 48,
+     "ITA Airways": 60
+    },
+    "2027-01-06": {
+     "Ryanair": 41,
+     "ITA Airways": 53
+    },
+    "2027-01-07": {
+     "Ryanair": 30,
+     "ITA Airways": 49
+    },
+    "2027-01-08": {
+     "Ryanair": 35,
+     "Wizz Air": 37,
+     "ITA Airways": 65
+    },
+    "2027-01-09": {
+     "Wizz Air": 29,
+     "ITA Airways": 44
+    },
+    "2027-01-10": {
+     "Ryanair": 40,
+     "Wizz Air": 53,
+     "ITA Airways": 55
+    },
+    "2027-01-11": {
+     "Ryanair": 35,
+     "ITA Airways": 44
+    },
+    "2027-01-12": {
+     "Ryanair": 29,
+     "ITA Airways": 46
+    },
+    "2027-01-13": {
+     "Wizz Air": 28,
+     "ITA Airways": 46
+    },
+    "2027-01-14": {
+     "Ryanair": 28,
+     "Wizz Air": 35,
+     "ITA Airways": 38
+    },
+    "2027-01-15": {
+     "Ryanair": 43,
+     "Wizz Air": 46,
+     "ITA Airways": 61
+    },
+    "2027-01-16": {
+     "Ryanair": 34,
+     "Wizz Air": 36,
+     "ITA Airways": 44
+    },
+    "2027-01-17": {
+     "Ryanair": 40,
+     "Wizz Air": 48,
+     "ITA Airways": 57
+    },
+    "2027-01-18": {
+     "Ryanair": 37,
+     "Wizz Air": 37,
+     "ITA Airways": 48
+    },
+    "2027-01-19": {
+     "Ryanair": 24,
+     "ITA Airways": 45
+    },
+    "2027-01-20": {
+     "Ryanair": 30,
+     "Wizz Air": 26,
+     "ITA Airways": 37
+    },
+    "2027-01-21": {
+     "Ryanair": 35,
+     "Wizz Air": 33,
+     "ITA Airways": 46
+    },
+    "2027-01-22": {
+     "Ryanair": 32,
+     "Wizz Air": 35,
+     "ITA Airways": 57
+    },
+    "2027-01-23": {
+     "Ryanair": 33,
+     "Wizz Air": 37,
+     "ITA Airways": 52
+    },
+    "2027-01-24": {
+     "Ryanair": 38,
+     "Wizz Air": 50,
+     "ITA Airways": 56
+    },
+    "2027-01-25": {
+     "Ryanair": 37,
+     "Wizz Air": 33,
+     "ITA Airways": 48
+    },
+    "2027-01-26": {
+     "Ryanair": 25,
+     "Wizz Air": 32,
+     "ITA Airways": 43
+    },
+    "2027-01-27": {
+     "Wizz Air": 28,
+     "ITA Airways": 42
+    },
+    "2027-01-28": {
+     "Ryanair": 31,
+     "Wizz Air": 37,
+     "ITA Airways": 40
+    },
+    "2027-01-29": {
+     "Ryanair": 41,
+     "Wizz Air": 37,
+     "ITA Airways": 59
+    },
+    "2027-01-30": {
+     "Ryanair": 30,
+     "Wizz Air": 39,
+     "ITA Airways": 47
+    },
+    "2027-01-31": {
+     "Ryanair": 52,
+     "Wizz Air": 46,
+     "ITA Airways": 61
+    },
+    "2027-02-01": {
+     "Ryanair": 31,
+     "Wizz Air": 38,
+     "ITA Airways": 53
+    },
+    "2027-02-02": {
+     "Ryanair": 22,
+     "Wizz Air": 24,
+     "ITA Airways": 37
+    },
+    "2027-02-03": {
+     "Ryanair": 28,
+     "ITA Airways": 39
+    },
+    "2027-02-04": {
+     "Ryanair": 33,
+     "ITA Airways": 37
+    },
+    "2027-02-05": {
+     "Ryanair": 37,
+     "Wizz Air": 35,
+     "ITA Airways": 45
+    },
+    "2027-02-06": {
+     "Ryanair": 29,
+     "Wizz Air": 34,
+     "ITA Airways": 39
+    },
+    "2027-02-07": {
+     "Ryanair": 44,
+     "Wizz Air": 39,
+     "ITA Airways": 52
+    },
+    "2027-02-08": {
+     "Ryanair": 28,
+     "Wizz Air": 36,
+     "ITA Airways": 47
+    },
+    "2027-02-09": {
+     "Ryanair": 25,
+     "ITA Airways": 32
+    },
+    "2027-02-10": {
+     "Ryanair": 22,
+     "Wizz Air": 29,
+     "ITA Airways": 38
+    },
+    "2027-02-11": {
+     "Ryanair": 31,
+     "Wizz Air": 30,
+     "ITA Airways": 39
+    },
+    "2027-02-12": {
+     "Ryanair": 34,
+     "ITA Airways": 57
+    },
+    "2027-02-13": {
+     "Ryanair": 27,
+     "ITA Airways": 50
+    },
+    "2027-02-14": {
+     "Ryanair": 44,
+     "Wizz Air": 40,
+     "ITA Airways": 69
+    },
+    "2027-02-15": {
+     "Ryanair": 32,
+     "ITA Airways": 54
+    },
+    "2027-02-16": {
+     "Ryanair": 24,
+     "Wizz Air": 31,
+     "ITA Airways": 36
+    },
+    "2027-02-17": {
+     "Wizz Air": 28,
+     "ITA Airways": 34
+    },
+    "2027-02-18": {
+     "Ryanair": 27,
+     "ITA Airways": 48
+    },
+    "2027-02-19": {
+     "Ryanair": 40,
+     "Wizz Air": 38,
+     "ITA Airways": 47
+    },
+    "2027-02-20": {
+     "Ryanair": 30,
+     "Wizz Air": 36,
+     "ITA Airways": 42
+    },
+    "2027-02-21": {
+     "Ryanair": 42,
+     "Wizz Air": 37,
+     "ITA Airways": 66
+    },
+    "2027-02-22": {
+     "Ryanair": 33,
+     "Wizz Air": 28,
+     "ITA Airways": 51
+    },
+    "2027-02-23": {
+     "Ryanair": 22,
+     "Wizz Air": 29,
+     "ITA Airways": 43
+    },
+    "2027-02-24": {
+     "Ryanair": 22,
+     "ITA Airways": 36
+    },
+    "2027-02-25": {
+     "Ryanair": 26,
+     "Wizz Air": 35,
+     "ITA Airways": 47
+    },
+    "2027-02-26": {
+     "Ryanair": 30,
+     "Wizz Air": 37,
+     "ITA Airways": 49
+    },
+    "2027-02-27": {
+     "Ryanair": 25,
+     "Wizz Air": 29,
+     "ITA Airways": 49
+    },
+    "2027-02-28": {
+     "Ryanair": 49,
+     "Wizz Air": 39,
+     "ITA Airways": 72
+    },
+    "2027-03-01": {
+     "Ryanair": 39,
+     "Wizz Air": 38,
+     "ITA Airways": 63
+    },
+    "2027-03-02": {
+     "Ryanair": 26,
+     "ITA Airways": 50
+    },
+    "2027-03-03": {
+     "Ryanair": 28,
+     "ITA Airways": 43
+    },
+    "2027-03-04": {
+     "Ryanair": 33,
+     "ITA Airways": 56
+    },
+    "2027-03-05": {
+     "Ryanair": 44,
+     "Wizz Air": 49,
+     "ITA Airways": 62
+    },
+    "2027-03-06": {
+     "Ryanair": 38,
+     "Wizz Air": 31,
+     "ITA Airways": 45
+    },
+    "2027-03-07": {
+     "Ryanair": 46,
+     "Wizz Air": 59,
+     "ITA Airways": 64
+    },
+    "2027-03-08": {
+     "Wizz Air": 37,
+     "ITA Airways": 58
+    },
+    "2027-03-09": {
+     "Ryanair": 35,
+     "Wizz Air": 29,
+     "ITA Airways": 49
+    },
+    "2027-03-10": {
+     "Ryanair": 35,
+     "Wizz Air": 29,
+     "ITA Airways": 44
+    },
+    "2027-03-11": {
+     "Ryanair": 39,
+     "Wizz Air": 39,
+     "ITA Airways": 45
+    },
+    "2027-03-12": {
+     "Ryanair": 40,
+     "ITA Airways": 68
+    },
+    "2027-03-13": {
+     "Ryanair": 41,
+     "Wizz Air": 41,
+     "ITA Airways": 53
+    },
+    "2027-03-14": {
+     "Ryanair": 49,
+     "Wizz Air": 56,
+     "ITA Airways": 72
+    },
+    "2027-03-15": {
+     "Ryanair": 33,
+     "Wizz Air": 44,
+     "ITA Airways": 48
+    },
+    "2027-03-16": {
+     "Ryanair": 31,
+     "ITA Airways": 48
+    },
+    "2027-03-17": {
+     "Ryanair": 33,
+     "Wizz Air": 27,
+     "ITA Airways": 50
+    },
+    "2027-03-18": {
+     "Ryanair": 29,
+     "Wizz Air": 31,
+     "ITA Airways": 56
+    },
+    "2027-03-19": {
+     "Ryanair": 38,
+     "Wizz Air": 42,
+     "ITA Airways": 53
+    },
+    "2027-03-20": {
+     "Ryanair": 39,
+     "Wizz Air": 33,
+     "ITA Airways": 54
+    },
+    "2027-03-21": {
+     "Ryanair": 58,
+     "ITA Airways": 62
+    },
+    "2027-03-22": {
+     "Wizz Air": 44,
+     "ITA Airways": 64
+    },
+    "2027-03-23": {
+     "Wizz Air": 31,
+     "ITA Airways": 50
+    },
+    "2027-03-24": {
+     "Ryanair": 50,
+     "ITA Airways": 76
+    },
+    "2027-03-25": {
+     "Wizz Air": 45,
+     "ITA Airways": 79
+    },
+    "2027-03-26": {
+     "Ryanair": 67,
+     "Wizz Air": 74,
+     "ITA Airways": 107
+    },
+    "2027-03-27": {
+     "Ryanair": 59,
+     "Wizz Air": 55,
+     "ITA Airways": 72
+    },
+    "2027-03-28": {
+     "Ryanair": 74,
+     "Wizz Air": 78,
+     "ITA Airways": 89
+    },
+    "2027-03-29": {
+     "Ryanair": 52,
+     "Wizz Air": 63,
+     "ITA Airways": 89
+    },
+    "2027-03-30": {
+     "Ryanair": 39,
+     "ITA Airways": 62
+    },
+    "2027-03-31": {
+     "Ryanair": 45,
+     "ITA Airways": 73
+    },
+    "2027-04-01": {
+     "Ryanair": 58,
+     "Wizz Air": 67,
+     "ITA Airways": 101
+    },
+    "2027-04-02": {
+     "Ryanair": 74,
+     "ITA Airways": 139
+    },
+    "2027-04-03": {
+     "Ryanair": 72,
+     "Wizz Air": 73,
+     "ITA Airways": 111
+    },
+    "2027-04-04": {
+     "Ryanair": 98,
+     "ITA Airways": 169
+    },
+    "2027-04-05": {
+     "Ryanair": 63,
+     "Wizz Air": 85,
+     "ITA Airways": 108
+    },
+    "2027-04-06": {
+     "Ryanair": 43,
+     "Wizz Air": 49,
+     "ITA Airways": 57
+    },
+    "2027-04-07": {
+     "Ryanair": 44,
+     "ITA Airways": 59
+    },
+    "2027-04-08": {
+     "Ryanair": 39,
+     "Wizz Air": 46,
+     "ITA Airways": 74
+    },
+    "2027-04-09": {
+     "Ryanair": 55,
+     "Wizz Air": 63,
+     "ITA Airways": 80
+    },
+    "2027-04-10": {
+     "Ryanair": 47,
+     "Wizz Air": 52,
+     "ITA Airways": 83
+    },
+    "2027-04-11": {
+     "Ryanair": 72,
+     "Wizz Air": 71,
+     "ITA Airways": 93
+    },
+    "2027-04-12": {
+     "Ryanair": 56,
+     "Wizz Air": 60,
+     "ITA Airways": 64
+    },
+    "2027-04-13": {
+     "Ryanair": 41,
+     "ITA Airways": 65
+    },
+    "2027-04-14": {
+     "Ryanair": 40,
+     "Wizz Air": 47,
+     "ITA Airways": 66
+    },
+    "2027-04-15": {
+     "Ryanair": 52,
+     "Wizz Air": 47,
+     "ITA Airways": 63
+    },
+    "2027-04-16": {
+     "Ryanair": 67,
+     "ITA Airways": 89
+    },
+    "2027-04-17": {
+     "Ryanair": 46,
+     "Wizz Air": 51,
+     "ITA Airways": 80
+    },
+    "2027-04-18": {
+     "Ryanair": 73,
+     "Wizz Air": 68,
+     "ITA Airways": 92
+    },
+    "2027-04-19": {
+     "Ryanair": 52,
+     "Wizz Air": 60,
+     "ITA Airways": 86
+    },
+    "2027-04-20": {
+     "Ryanair": 48,
+     "Wizz Air": 36,
+     "ITA Airways": 53
+    },
+    "2027-04-21": {
+     "Ryanair": 48,
+     "Wizz Air": 49,
+     "ITA Airways": 69
+    },
+    "2027-04-22": {
+     "Ryanair": 47,
+     "Wizz Air": 52,
+     "ITA Airways": 73
+    },
+    "2027-04-23": {
+     "Ryanair": 74,
+     "Wizz Air": 80,
+     "ITA Airways": 115
+    },
+    "2027-04-24": {
+     "Ryanair": 63,
+     "Wizz Air": 59,
+     "ITA Airways": 81
+    },
+    "2027-04-25": {
+     "Ryanair": 76,
+     "Wizz Air": 93,
+     "ITA Airways": 134
+    },
+    "2027-04-26": {
+     "Ryanair": 64,
+     "ITA Airways": 104
+    },
+    "2027-04-27": {
+     "Ryanair": 45,
+     "ITA Airways": 56
+    },
+    "2027-04-28": {
+     "Ryanair": 39,
+     "Wizz Air": 49,
+     "ITA Airways": 69
+    },
+    "2027-04-29": {
+     "Ryanair": 52,
+     "Wizz Air": 51,
+     "ITA Airways": 66
+    },
+    "2027-04-30": {
+     "Ryanair": 79,
+     "ITA Airways": 124
+    },
+    "2027-05-01": {
+     "Ryanair": 69,
+     "Wizz Air": 72,
+     "ITA Airways": 83
+    },
+    "2027-05-02": {
+     "Ryanair": 92,
+     "Wizz Air": 88,
+     "ITA Airways": 117
+    },
+    "2027-05-03": {
+     "Wizz Air": 76,
+     "ITA Airways": 104
+    },
+    "2027-05-04": {
+     "Ryanair": 42,
+     "Wizz Air": 37,
+     "ITA Airways": 65
+    },
+    "2027-05-05": {
+     "Ryanair": 35,
+     "Wizz Air": 39,
+     "ITA Airways": 65
+    },
+    "2027-05-06": {
+     "Ryanair": 39,
+     "Wizz Air": 50,
+     "ITA Airways": 56
+    },
+    "2027-05-07": {
+     "Ryanair": 56,
+     "Wizz Air": 69,
+     "ITA Airways": 90
+    },
+    "2027-05-08": {
+     "Ryanair": 51,
+     "Wizz Air": 57,
+     "ITA Airways": 75
+    },
+    "2027-05-09": {
+     "Ryanair": 68,
+     "ITA Airways": 86
+    },
+    "2027-05-10": {
+     "Ryanair": 50,
+     "ITA Airways": 61
+    },
+    "2027-05-11": {
+     "Ryanair": 40,
+     "Wizz Air": 37,
+     "ITA Airways": 68
+    },
+    "2027-05-12": {
+     "Ryanair": 42,
+     "ITA Airways": 49
+    },
+    "2027-05-13": {
+     "Ryanair": 45,
+     "Wizz Air": 52,
+     "ITA Airways": 71
+    },
+    "2027-05-14": {
+     "Ryanair": 59,
+     "Wizz Air": 62,
+     "ITA Airways": 81
+    },
+    "2027-05-15": {
+     "Ryanair": 50,
+     "Wizz Air": 56,
+     "ITA Airways": 74
+    },
+    "2027-05-16": {
+     "Ryanair": 74,
+     "ITA Airways": 82
+    },
+    "2027-05-17": {
+     "Wizz Air": 59,
+     "ITA Airways": 71
+    },
+    "2027-05-18": {
+     "Ryanair": 46,
+     "Wizz Air": 47,
+     "ITA Airways": 67
+    },
+    "2027-05-19": {
+     "Ryanair": 34,
+     "Wizz Air": 35,
+     "ITA Airways": 66
+    },
+    "2027-05-20": {
+     "Ryanair": 44,
+     "ITA Airways": 70
+    },
+    "2027-05-21": {
+     "ITA Airways": 89
+    },
+    "2027-05-22": {
+     "Ryanair": 52,
+     "Wizz Air": 50,
+     "ITA Airways": 76
+    },
+    "2027-05-23": {
+     "Ryanair": 65,
+     "Wizz Air": 61,
+     "ITA Airways": 104
+    },
+    "2027-05-24": {
+     "Ryanair": 55,
+     "Wizz Air": 44,
+     "ITA Airways": 64
+    },
+    "2027-05-25": {
+     "Ryanair": 47,
+     "ITA Airways": 62
+    },
+    "2027-05-26": {
+     "Ryanair": 45,
+     "Wizz Air": 37,
+     "ITA Airways": 65
+    },
+    "2027-05-27": {
+     "Ryanair": 39,
+     "Wizz Air": 42,
+     "ITA Airways": 58
+    },
+    "2027-05-28": {
+     "Ryanair": 65,
+     "Wizz Air": 66,
+     "ITA Airways": 72
+    },
+    "2027-05-29": {
+     "Ryanair": 46,
+     "Wizz Air": 44,
+     "ITA Airways": 67
+    },
+    "2027-05-30": {
+     "Ryanair": 65,
+     "ITA Airways": 81
+    },
+    "2027-05-31": {
+     "Ryanair": 42,
+     "Wizz Air": 53,
+     "ITA Airways": 74
+    },
+    "2027-06-01": {
+     "Ryanair": 68,
+     "Wizz Air": 65,
+     "ITA Airways": 98
+    },
+    "2027-06-02": {
+     "Ryanair": 74,
+     "ITA Airways": 112
+    },
+    "2027-06-03": {
+     "Ryanair": 77,
+     "Wizz Air": 75,
+     "ITA Airways": 125
+    },
+    "2027-06-04": {
+     "Ryanair": 71,
+     "ITA Airways": 99
+    },
+    "2027-06-05": {
+     "Ryanair": 66,
+     "Wizz Air": 59,
+     "ITA Airways": 109
+    },
+    "2027-06-06": {
+     "Ryanair": 96,
+     "ITA Airways": 149
+    },
+    "2027-06-07": {
+     "Ryanair": 77,
+     "ITA Airways": 87
+    },
+    "2027-06-08": {
+     "Wizz Air": 48,
+     "ITA Airways": 89
+    },
+    "2027-06-09": {
+     "Ryanair": 58,
+     "Wizz Air": 59,
+     "ITA Airways": 93
+    },
+    "2027-06-10": {
+     "Ryanair": 59,
+     "Wizz Air": 70,
+     "ITA Airways": 90
+    },
+    "2027-06-11": {
+     "Ryanair": 68,
+     "Wizz Air": 75,
+     "ITA Airways": 107
+    },
+    "2027-06-12": {
+     "Ryanair": 69,
+     "ITA Airways": 96
+    },
+    "2027-06-13": {
+     "Ryanair": 88,
+     "Wizz Air": 78,
+     "ITA Airways": 122
+    },
+    "2027-06-14": {
+     "Ryanair": 65,
+     "Wizz Air": 80,
+     "ITA Airways": 114
+    },
+    "2027-06-15": {
+     "ITA Airways": 84
+    },
+    "2027-06-16": {
+     "Ryanair": 48,
+     "Wizz Air": 58,
+     "ITA Airways": 72
+    },
+    "2027-06-17": {
+     "Ryanair": 70,
+     "ITA Airways": 79
+    },
+    "2027-06-18": {
+     "Ryanair": 69,
+     "Wizz Air": 76,
+     "ITA Airways": 110
+    },
+    "2027-06-19": {
+     "Ryanair": 71,
+     "ITA Airways": 107
+    },
+    "2027-06-20": {
+     "Ryanair": 91,
+     "Wizz Air": 103,
+     "ITA Airways": 137
+    },
+    "2027-06-21": {
+     "Ryanair": 67,
+     "ITA Airways": 106
+    },
+    "2027-06-22": {
+     "Ryanair": 61,
+     "ITA Airways": 90
+    },
+    "2027-06-23": {
+     "Ryanair": 61,
+     "ITA Airways": 78
+    },
+    "2027-06-24": {
+     "Ryanair": 54,
+     "Wizz Air": 56,
+     "ITA Airways": 76
+    },
+    "2027-06-25": {
+     "Ryanair": 83,
+     "Wizz Air": 84,
+     "ITA Airways": 131
+    },
+    "2027-06-26": {
+     "Ryanair": 69,
+     "Wizz Air": 64,
+     "ITA Airways": 87
+    },
+    "2027-06-27": {
+     "Ryanair": 97,
+     "Wizz Air": 94,
+     "ITA Airways": 129
+    },
+    "2027-06-28": {
+     "Ryanair": 76,
+     "Wizz Air": 71,
+     "ITA Airways": 83
+    },
+    "2027-06-29": {
+     "Ryanair": 60,
+     "Wizz Air": 56,
+     "ITA Airways": 87
+    },
+    "2027-06-30": {
+     "Ryanair": 56,
+     "ITA Airways": 90
+    },
+    "2027-07-01": {
+     "Ryanair": 100,
+     "Wizz Air": 113,
+     "ITA Airways": 139
+    },
+    "2027-07-02": {
+     "Ryanair": 116,
+     "Wizz Air": 112,
+     "ITA Airways": 202
+    },
+    "2027-07-03": {
+     "Ryanair": 87,
+     "ITA Airways": 123
+    },
+    "2027-07-04": {
+     "Ryanair": 142,
+     "ITA Airways": 214
+    },
+    "2027-07-05": {
+     "Ryanair": 122,
+     "Wizz Air": 91,
+     "ITA Airways": 142
+    },
+    "2027-07-06": {
+     "Ryanair": 83,
+     "Wizz Air": 78,
+     "ITA Airways": 110
+    },
+    "2027-07-07": {
+     "Wizz Air": 93,
+     "ITA Airways": 137
+    },
+    "2027-07-08": {
+     "Ryanair": 82,
+     "Wizz Air": 89,
+     "ITA Airways": 140
+    },
+    "2027-07-09": {
+     "Ryanair": 107,
+     "Wizz Air": 113,
+     "ITA Airways": 170
+    },
+    "2027-07-10": {
+     "Ryanair": 87,
+     "Wizz Air": 114,
+     "ITA Airways": 136
+    },
+    "2027-07-11": {
+     "Ryanair": 133,
+     "Wizz Air": 164,
+     "ITA Airways": 195
+    },
+    "2027-07-12": {
+     "Ryanair": 106,
+     "Wizz Air": 109,
+     "ITA Airways": 173
+    },
+    "2027-07-13": {
+     "Ryanair": 95,
+     "ITA Airways": 144
+    },
+    "2027-07-14": {
+     "Ryanair": 81,
+     "Wizz Air": 92,
+     "ITA Airways": 128
+    },
+    "2027-07-15": {
+     "Ryanair": 83,
+     "Wizz Air": 86,
+     "ITA Airways": 150
+    },
+    "2027-07-16": {
+     "Ryanair": 118,
+     "Wizz Air": 119,
+     "ITA Airways": 165
+    },
+    "2027-07-17": {
+     "Wizz Air": 95,
+     "ITA Airways": 142
+    },
+    "2027-07-18": {
+     "Ryanair": 128,
+     "Wizz Air": 124,
+     "ITA Airways": 181
+    },
+    "2027-07-19": {
+     "Ryanair": 92,
+     "Wizz Air": 95,
+     "ITA Airways": 141
+    },
+    "2027-07-20": {
+     "Ryanair": 89,
+     "ITA Airways": 103
+    },
+    "2027-07-21": {
+     "Ryanair": 94,
+     "Wizz Air": 88,
+     "ITA Airways": 121
+    },
+    "2027-07-22": {
+     "Ryanair": 79,
+     "ITA Airways": 144
+    },
+    "2027-07-23": {
+     "Ryanair": 108,
+     "ITA Airways": 159
+    },
+    "2027-07-24": {
+     "Ryanair": 93,
+     "Wizz Air": 101,
+     "ITA Airways": 142
+    },
+    "2027-07-25": {
+     "Ryanair": 149,
+     "Wizz Air": 138,
+     "ITA Airways": 235
+    },
+    "2027-07-26": {
+     "Ryanair": 106,
+     "Wizz Air": 114,
+     "ITA Airways": 166
+    },
+    "2027-07-27": {
+     "Wizz Air": 78,
+     "ITA Airways": 138
+    },
+    "2027-07-28": {
+     "Ryanair": 91,
+     "Wizz Air": 86,
+     "ITA Airways": 135
+    },
+    "2027-07-29": {
+     "Ryanair": 109,
+     "Wizz Air": 98,
+     "ITA Airways": 128
+    },
+    "2027-07-30": {
+     "Ryanair": 110,
+     "Wizz Air": 141,
+     "ITA Airways": 183
+    },
+    "2027-07-31": {
+     "Ryanair": 100,
+     "Wizz Air": 114,
+     "ITA Airways": 161
+    },
+    "2027-08-01": {
+     "Ryanair": 177,
+     "Wizz Air": 168,
+     "ITA Airways": 236
+    },
+    "2027-08-02": {
+     "Ryanair": 117,
+     "Wizz Air": 134,
+     "ITA Airways": 153
+    },
+    "2027-08-03": {
+     "Ryanair": 112,
+     "ITA Airways": 124
+    },
+    "2027-08-04": {
+     "Ryanair": 93,
+     "ITA Airways": 163
+    },
+    "2027-08-05": {
+     "Ryanair": 104,
+     "Wizz Air": 124,
+     "ITA Airways": 179
+    },
+    "2027-08-06": {
+     "Wizz Air": 169,
+     "ITA Airways": 217
+    },
+    "2027-08-07": {
+     "Ryanair": 127,
+     "ITA Airways": 187
+    },
+    "2027-08-08": {
+     "Ryanair": 225,
+     "Wizz Air": 199,
+     "ITA Airways": 271
+    },
+    "2027-08-09": {
+     "Ryanair": 179,
+     "Wizz Air": 148,
+     "ITA Airways": 240
+    },
+    "2027-08-10": {
+     "Ryanair": 131,
+     "Wizz Air": 123,
+     "ITA Airways": 194
+    },
+    "2027-08-11": {
+     "Ryanair": 130,
+     "ITA Airways": 165
+    },
+    "2027-08-12": {
+     "Ryanair": 139,
+     "Wizz Air": 144,
+     "ITA Airways": 206
+    },
+    "2027-08-13": {
+     "Ryanair": 200,
+     "Wizz Air": 172,
+     "ITA Airways": 276
+    },
+    "2027-08-14": {
+     "Ryanair": 157,
+     "Wizz Air": 133,
+     "ITA Airways": 223
+    },
+    "2027-08-15": {
+     "Ryanair": 231,
+     "ITA Airways": 264
+    },
+    "2027-08-16": {
+     "Ryanair": 180,
+     "Wizz Air": 152,
+     "ITA Airways": 189
+    },
+    "2027-08-17": {
+     "Ryanair": 142,
+     "ITA Airways": 168
+    },
+    "2027-08-18": {
+     "Ryanair": 131,
+     "Wizz Air": 125,
+     "ITA Airways": 157
+    },
+    "2027-08-19": {
+     "Ryanair": 125,
+     "ITA Airways": 202
+    },
+    "2027-08-20": {
+     "ITA Airways": 243
+    },
+    "2027-08-21": {
+     "Ryanair": 168,
+     "Wizz Air": 161,
+     "ITA Airways": 247
+    },
+    "2027-08-22": {
+     "Ryanair": 188,
+     "Wizz Air": 247,
+     "ITA Airways": 314
+    },
+    "2027-08-23": {
+     "Ryanair": 107,
+     "Wizz Air": 136,
+     "ITA Airways": 194
+    },
+    "2027-08-24": {
+     "Ryanair": 94,
+     "Wizz Air": 101,
+     "ITA Airways": 171
+    },
+    "2027-08-25": {
+     "Ryanair": 114,
+     "ITA Airways": 138
+    },
+    "2027-08-26": {
+     "Wizz Air": 103,
+     "ITA Airways": 174
+    },
+    "2027-08-27": {
+     "Ryanair": 139,
+     "Wizz Air": 142,
+     "ITA Airways": 180
+    },
+    "2027-08-28": {
+     "Ryanair": 123,
+     "ITA Airways": 185
+    },
+    "2027-08-29": {
+     "Ryanair": 179,
+     "Wizz Air": 170,
+     "ITA Airways": 283
+    },
+    "2027-08-30": {
+     "Ryanair": 141,
+     "Wizz Air": 148,
+     "ITA Airways": 181
+    },
+    "2027-08-31": {
+     "Ryanair": 111,
+     "Wizz Air": 112,
+     "ITA Airways": 124
+    },
+    "2027-09-01": {
+     "Ryanair": 56,
+     "ITA Airways": 83
+    },
+    "2027-09-02": {
+     "Ryanair": 72,
+     "Wizz Air": 60,
+     "ITA Airways": 108
+    },
+    "2027-09-03": {
+     "Ryanair": 74,
+     "Wizz Air": 87,
+     "ITA Airways": 116
+    },
+    "2027-09-04": {
+     "Ryanair": 58,
+     "Wizz Air": 72,
+     "ITA Airways": 94
+    },
+    "2027-09-05": {
+     "Ryanair": 89,
+     "Wizz Air": 113,
+     "ITA Airways": 119
+    },
+    "2027-09-06": {
+     "Ryanair": 70,
+     "Wizz Air": 76,
+     "ITA Airways": 96
+    },
+    "2027-09-07": {
+     "Ryanair": 48,
+     "Wizz Air": 51,
+     "ITA Airways": 96
+    },
+    "2027-09-08": {
+     "Ryanair": 53,
+     "Wizz Air": 54,
+     "ITA Airways": 87
+    },
+    "2027-09-09": {
+     "Ryanair": 70,
+     "Wizz Air": 59,
+     "ITA Airways": 107
+    },
+    "2027-09-10": {
+     "ITA Airways": 140
+    },
+    "2027-09-11": {
+     "Wizz Air": 74,
+     "ITA Airways": 107
+    },
+    "2027-09-12": {
+     "Ryanair": 85,
+     "ITA Airways": 163
+    },
+    "2027-09-13": {
+     "Ryanair": 68,
+     "Wizz Air": 85,
+     "ITA Airways": 104
+    },
+    "2027-09-14": {
+     "Ryanair": 63,
+     "Wizz Air": 66,
+     "ITA Airways": 75
+    },
+    "2027-09-15": {
+     "Ryanair": 52,
+     "Wizz Air": 59,
+     "ITA Airways": 95
+    },
+    "2027-09-16": {
+     "Ryanair": 68,
+     "ITA Airways": 80
+    },
+    "2027-09-17": {
+     "Ryanair": 88,
+     "Wizz Air": 73,
+     "ITA Airways": 135
+    },
+    "2027-09-18": {
+     "Ryanair": 65,
+     "Wizz Air": 64,
+     "ITA Airways": 103
+    },
+    "2027-09-19": {
+     "Ryanair": 84,
+     "Wizz Air": 89,
+     "ITA Airways": 138
+    },
+    "2027-09-20": {
+     "Ryanair": 73,
+     "Wizz Air": 67,
+     "ITA Airways": 98
+    },
+    "2027-09-21": {
+     "Wizz Air": 55,
+     "ITA Airways": 74
+    },
+    "2027-09-22": {
+     "Ryanair": 56,
+     "ITA Airways": 76
+    },
+    "2027-09-23": {
+     "Ryanair": 56,
+     "ITA Airways": 103
+    },
+    "2027-09-24": {
+     "Ryanair": 88,
+     "Wizz Air": 92,
+     "ITA Airways": 103
+    },
+    "2027-09-25": {
+     "Ryanair": 77,
+     "Wizz Air": 69,
+     "ITA Airways": 91
+    },
+    "2027-09-26": {
+     "ITA Airways": 129
+    },
+    "2027-09-27": {
+     "Ryanair": 60,
+     "Wizz Air": 80,
+     "ITA Airways": 96
+    },
+    "2027-09-28": {
+     "Ryanair": 50,
+     "Wizz Air": 70,
+     "ITA Airways": 98
+    },
+    "2027-09-29": {
+     "Ryanair": 48,
+     "Wizz Air": 57,
+     "ITA Airways": 74
+    },
+    "2027-09-30": {
+     "Ryanair": 56,
+     "Wizz Air": 59,
+     "ITA Airways": 91
+    },
+    "2027-10-01": {
+     "Ryanair": 63,
+     "Wizz Air": 69,
+     "ITA Airways": 82
+    },
+    "2027-10-02": {
+     "Ryanair": 57,
+     "Wizz Air": 49,
+     "ITA Airways": 70
+    },
+    "2027-10-03": {
+     "Ryanair": 70,
+     "Wizz Air": 77,
+     "ITA Airways": 96
+    },
+    "2027-10-04": {
+     "Ryanair": 44,
+     "ITA Airways": 77
+    },
+    "2027-10-05": {
+     "Ryanair": 44,
+     "ITA Airways": 59
+    },
+    "2027-10-06": {
+     "Ryanair": 43,
+     "Wizz Air": 41,
+     "ITA Airways": 62
+    },
+    "2027-10-07": {
+     "Ryanair": 40,
+     "Wizz Air": 56,
+     "ITA Airways": 68
+    },
+    "2027-10-08": {
+     "Ryanair": 68,
+     "Wizz Air": 71,
+     "ITA Airways": 82
+    },
+    "2027-10-09": {
+     "Ryanair": 42,
+     "Wizz Air": 55,
+     "ITA Airways": 69
+    },
+    "2027-10-10": {
+     "Wizz Air": 75,
+     "ITA Airways": 90
+    },
+    "2027-10-11": {
+     "Wizz Air": 47,
+     "ITA Airways": 87
+    },
+    "2027-10-12": {
+     "Ryanair": 48,
+     "Wizz Air": 41,
+     "ITA Airways": 60
+    },
+    "2027-10-13": {
+     "Ryanair": 41,
+     "Wizz Air": 50,
+     "ITA Airways": 67
+    },
+    "2027-10-14": {
+     "Ryanair": 54,
+     "ITA Airways": 71
+    },
+    "2027-10-15": {
+     "Ryanair": 59,
+     "ITA Airways": 95
+    },
+    "2027-10-16": {
+     "Ryanair": 56,
+     "Wizz Air": 49,
+     "ITA Airways": 75
+    },
+    "2027-10-17": {
+     "Ryanair": 78,
+     "Wizz Air": 70,
+     "ITA Airways": 113
+    },
+    "2027-10-18": {
+     "Ryanair": 55,
+     "Wizz Air": 51,
+     "ITA Airways": 75
+    },
+    "2027-10-19": {
+     "Ryanair": 36,
+     "Wizz Air": 47,
+     "ITA Airways": 56
+    },
+    "2027-10-20": {
+     "Ryanair": 47,
+     "Wizz Air": 48,
+     "ITA Airways": 67
+    },
+    "2027-10-21": {
+     "Ryanair": 43,
+     "Wizz Air": 53,
+     "ITA Airways": 77
+    },
+    "2027-10-22": {
+     "Ryanair": 56,
+     "ITA Airways": 78
+    },
+    "2027-10-23": {
+     "Ryanair": 53,
+     "Wizz Air": 54,
+     "ITA Airways": 73
+    },
+    "2027-10-24": {
+     "Ryanair": 66,
+     "Wizz Air": 62,
+     "ITA Airways": 86
+    },
+    "2027-10-25": {
+     "Ryanair": 58,
+     "Wizz Air": 57,
+     "ITA Airways": 88
+    },
+    "2027-10-26": {
+     "Ryanair": 36,
+     "Wizz Air": 39,
+     "ITA Airways": 61
+    },
+    "2027-10-27": {
+     "Ryanair": 47,
+     "Wizz Air": 49,
+     "ITA Airways": 52
+    },
+    "2027-10-28": {
+     "Ryanair": 43,
+     "Wizz Air": 52,
+     "ITA Airways": 79
+    },
+    "2027-10-29": {
+     "Ryanair": 61,
+     "Wizz Air": 60,
+     "ITA Airways": 76
+    },
+    "2027-10-30": {
+     "Ryanair": 42,
+     "Wizz Air": 51,
+     "ITA Airways": 73
+    },
+    "2027-10-31": {
+     "Ryanair": 57,
+     "Wizz Air": 78,
+     "ITA Airways": 104
+    },
+    "2027-11-01": {
+     "Ryanair": 45,
+     "ITA Airways": 66
+    },
+    "2027-11-02": {
+     "Ryanair": 36,
+     "Wizz Air": 32,
+     "ITA Airways": 49
+    },
+    "2027-11-03": {
+     "Ryanair": 35,
+     "Wizz Air": 32,
+     "ITA Airways": 40
+    },
+    "2027-11-04": {
+     "Ryanair": 31,
+     "Wizz Air": 34,
+     "ITA Airways": 52
+    },
+    "2027-11-05": {
+     "Ryanair": 42,
+     "Wizz Air": 50,
+     "ITA Airways": 53
+    },
+    "2027-11-06": {
+     "Ryanair": 31,
+     "ITA Airways": 55
+    },
+    "2027-11-07": {
+     "Ryanair": 54,
+     "ITA Airways": 81
+    },
+    "2027-11-08": {
+     "Wizz Air": 33,
+     "ITA Airways": 48
+    },
+    "2027-11-09": {
+     "Ryanair": 33,
+     "Wizz Air": 34,
+     "ITA Airways": 47
+    },
+    "2027-11-10": {
+     "Ryanair": 32,
+     "Wizz Air": 34,
+     "ITA Airways": 39
+    },
+    "2027-11-11": {
+     "Ryanair": 38,
+     "ITA Airways": 43
+    },
+    "2027-11-12": {
+     "Wizz Air": 51,
+     "ITA Airways": 70
+    },
+    "2027-11-13": {
+     "Ryanair": 33,
+     "ITA Airways": 57
+    },
+    "2027-11-14": {
+     "ITA Airways": 83
+    },
+    "2027-11-15": {
+     "Ryanair": 39,
+     "Wizz Air": 41,
+     "ITA Airways": 64
+    },
+    "2027-11-16": {
+     "Ryanair": 35,
+     "Wizz Air": 36,
+     "ITA Airways": 46
+    },
+    "2027-11-17": {
+     "Ryanair": 28,
+     "ITA Airways": 39
+    },
+    "2027-11-18": {
+     "Wizz Air": 41,
+     "ITA Airways": 52
+    },
+    "2027-11-19": {
+     "Ryanair": 46,
+     "Wizz Air": 46,
+     "ITA Airways": 71
+    },
+    "2027-11-20": {
+     "Ryanair": 37,
+     "Wizz Air": 40,
+     "ITA Airways": 51
+    },
+    "2027-11-21": {
+     "Ryanair": 46,
+     "Wizz Air": 47,
+     "ITA Airways": 68
+    },
+    "2027-11-22": {
+     "Ryanair": 40,
+     "Wizz Air": 40,
+     "ITA Airways": 53
+    },
+    "2027-11-23": {
+     "Ryanair": 26,
+     "Wizz Air": 30,
+     "ITA Airways": 51
+    },
+    "2027-11-24": {
+     "Ryanair": 31,
+     "ITA Airways": 51
+    },
+    "2027-11-25": {
+     "Ryanair": 35,
+     "Wizz Air": 34,
+     "ITA Airways": 50
+    },
+    "2027-11-26": {
+     "Ryanair": 47,
+     "ITA Airways": 73
+    },
+    "2027-11-27": {
+     "Ryanair": 31,
+     "Wizz Air": 34,
+     "ITA Airways": 46
+    },
+    "2027-11-28": {
+     "ITA Airways": 70
+    },
+    "2027-11-29": {
+     "Ryanair": 40,
+     "Wizz Air": 46,
+     "ITA Airways": 60
+    },
+    "2027-11-30": {
+     "Ryanair": 35,
+     "ITA Airways": 46
+    },
+    "2027-12-01": {
+     "Ryanair": 58,
+     "ITA Airways": 70
+    },
+    "2027-12-02": {
+     "Ryanair": 46,
+     "Wizz Air": 67,
+     "ITA Airways": 93
+    },
+    "2027-12-03": {
+     "Ryanair": 78,
+     "ITA Airways": 87
+    },
+    "2027-12-04": {
+     "Ryanair": 65,
+     "ITA Airways": 87
+    },
+    "2027-12-05": {
+     "Ryanair": 70,
+     "Wizz Air": 97,
+     "ITA Airways": 105
+    },
+    "2027-12-06": {
+     "Ryanair": 61,
+     "ITA Airways": 105
+    },
+    "2027-12-07": {
+     "Ryanair": 56,
+     "Wizz Air": 61,
+     "ITA Airways": 89
+    },
+    "2027-12-08": {
+     "Ryanair": 60,
+     "Wizz Air": 57,
+     "ITA Airways": 84
+    },
+    "2027-12-09": {
+     "Ryanair": 46,
+     "Wizz Air": 57,
+     "ITA Airways": 92
+    },
+    "2027-12-10": {
+     "Ryanair": 71,
+     "Wizz Air": 67,
+     "ITA Airways": 91
+    },
+    "2027-12-11": {
+     "Ryanair": 53,
+     "Wizz Air": 68,
+     "ITA Airways": 95
+    },
+    "2027-12-12": {
+     "Ryanair": 84,
+     "ITA Airways": 109
+    },
+    "2027-12-13": {
+     "Ryanair": 57,
+     "ITA Airways": 82
+    },
+    "2027-12-14": {
+     "Ryanair": 41,
+     "Wizz Air": 59,
+     "ITA Airways": 61
+    },
+    "2027-12-15": {
+     "Ryanair": 53,
+     "ITA Airways": 73
+    }
+   }
+  }
+ }
+}
