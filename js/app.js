@@ -12,7 +12,7 @@ const ROTTE = {
   "CTA-FCO": { nome: "Catania → Roma Fiumicino", da: "cta", a: "fco", zona: "roma-piazza-bologna" },
 };
 
-const stato = { rotta: "FCO-CTA", compagnia: "preferite", mese: null, giorno: null, prezzi: null, storico: [], bnb: null };
+const stato = { rotta: "FCO-CTA", compagnia: "preferite", mese: null, giorno: null, prezzi: null, storico: [], bnb: null, dal: "", al: "", ospiti: "2", voto: "80" };
 
 /* ---------- utilità ---------- */
 const $ = (id) => document.getElementById(id);
@@ -39,8 +39,8 @@ function minimoGiorno(offerte, filtro) {
   }
   return best;
 }
-function serie() {
-  const g = stato.prezzi.tratte[stato.rotta].giorni;
+function serie(rotta = stato.rotta) {
+  const g = stato.prezzi.tratte[rotta].giorni;
   return Object.keys(g).sort().map((d) => {
     const m = minimoGiorno(g[d], stato.compagnia);
     return m ? { data: d, prezzo: m.prezzo, compagnia: m.compagnia, offerte: g[d] } : null;
@@ -74,6 +74,7 @@ function render() {
   renderTrend();
   renderBest(S, fascia);
   renderBnb();
+  renderPiano();
 }
 
 function renderMeta() {
@@ -254,8 +255,75 @@ function renderBnb() {
   $("bnb-nota").textContent = stato.bnb.nota || "";
 }
 
+/* ---------- pianifica il viaggio ---------- */
+const inversa = (r) => (r === "FCO-CTA" ? "CTA-FCO" : "FCO-CTA");
+
+function fasceDi(S) {
+  if (!S.length) return () => 0;
+  const v = S.map((x) => x.prezzo), s = [quantile(v, 0.25), quantile(v, 0.5), quantile(v, 0.75)];
+  return (p) => (p <= s[0] ? 0 : p <= s[1] ? 1 : p <= s[2] ? 2 : 3);
+}
+function piuEconomicoVicino(S, data, raggio = 3) {
+  const centro = dataDa(data).getTime();
+  let best = null;
+  for (const x of S) {
+    const diff = Math.round(Math.abs(dataDa(x.data).getTime() - centro) / 86400000);
+    if (diff === 0 || diff > raggio) continue;
+    if (!best || x.prezzo < best.prezzo) best = x;
+  }
+  return best;
+}
+function voloHtml(titolo, rotta, data) {
+  const S = serie(rotta), x = S.find((s) => s.data === data);
+  if (!x) {
+    return `<div class="leg"><small>${titolo}</small><div class="l-d">${esc(ROTTE[rotta].nome)}</div><div class="l-d">${esc(dataLunga(data))}</div>
+      <div class="l-s">Nessun prezzo trovato per questo giorno${stato.compagnia === "tutte" ? "" : " con la compagnia scelta"}.</div></div>`;
+  }
+  const f = fasceDi(S)(x.prezzo), vicino = piuEconomicoVicino(S, data);
+  const risparmio = vicino ? x.prezzo - vicino.prezzo : 0;
+  return `<div class="leg t${f}"><small>${titolo} · ${FASCE[f]}</small><strong>${eur(x.prezzo)}</strong>
+    <div class="l-d">${esc(ROTTE[rotta].nome)}</div><div class="l-d">${esc(dataLunga(data))} · ${esc(x.compagnia)}</div>
+    <div class="l-s">${risparmio >= 1 ? `Il ${esc(dataLunga(vicino.data))} costa ${eur(vicino.prezzo)}: ${eur(risparmio)} in meno.` : "Nei 3 giorni vicini non c'è un prezzo più basso."}</div></div>`;
+}
+function urlBooking(zona, dal, al) {
+  const q = new URLSearchParams({
+    ss: zona.ricerca, checkin: dal, checkout: al, group_adults: stato.ospiti,
+    no_rooms: 1, group_children: 0, nflt: `review_score=${stato.voto}`, order: "price",
+  });
+  return "https://www.booking.com/searchresults.it.html?" + q.toString();
+}
+function renderPiano() {
+  const box = $("piano-risultato"), { dal, al } = stato;
+  if (!dal || !al) { box.innerHTML = `<p class="plan-hint">Scegli la data di andata e quella di ritorno per vedere voli e B&amp;B.</p>`; return; }
+  if (al <= dal) { box.innerHTML = `<p class="plan-hint">La data di ritorno deve essere dopo quella di andata.</p>`; return; }
+  const r = stato.rotta, ritorno = inversa(r);
+  const notti = Math.round((dataDa(al) - dataDa(dal)) / 86400000);
+  const citta = r === "FCO-CTA" ? "Catania" : "Roma";
+  const a = serie(r).find((x) => x.data === dal), b = serie(ritorno).find((x) => x.data === al);
+  const totale = a && b
+    ? `<div class="trip-total"><span>Totale voli andata e ritorno</span><b>${eur(a.prezzo + b.prezzo)}</b><span>${notti} ${notti === 1 ? "notte" : "notti"} a ${citta}</span></div>`
+    : `<div class="trip-total"><span>${notti} ${notti === 1 ? "notte" : "notti"} a ${citta}</span></div>`;
+  const z = stato.bnb && stato.bnb.zone[ROTTE[r].zona];
+  const maps = z && z.cerca && z.cerca["Google Maps"];
+  const bnb = z ? `<div class="plan-bnb"><h4>${esc(z.titolo)}</h4>
+      <p>Dal ${esc(dataLunga(dal))} al ${esc(dataLunga(al))}. Booking si apre con le tue date, ${stato.ospiti} ${stato.ospiti === "1" ? "ospite" : "ospiti"}, voto ${stato.voto / 10}+ e i risultati dal prezzo più basso. Prezzi e disponibilità li vedi lì (qui non posso leggerli); nei filtri di Booking scegli «Bed and breakfast» per vedere solo i B&amp;B.</p>
+      <div class="actions"><a class="btn" href="${esc(urlBooking(z, dal, al))}" target="_blank" rel="noopener">Cerca B&amp;B su Booking</a>
+      ${maps ? `<a class="btn ghost" href="${esc(maps)}" target="_blank" rel="noopener">Vedi la zona su Google Maps</a>` : ""}</div></div>` : "";
+  box.innerHTML = `<div class="legs">${voloHtml("Andata", r, dal)}${voloHtml("Ritorno", ritorno, al)}</div>${totale}${bnb}`;
+}
+function impostaDate() {
+  const date = Object.values(stato.prezzi.tratte).flatMap((t) => Object.keys(t.giorni)).sort();
+  if (!date.length) return;
+  ["dal", "al"].forEach((id) => { $(id).min = date[0]; $(id).max = date[date.length - 1]; });
+}
+
 /* ---------- eventi ---------- */
 function collega() {
+  $("piano-form").addEventListener("submit", (e) => e.preventDefault());
+  $("dal").addEventListener("change", (e) => { stato.dal = e.target.value; if (stato.dal) $("al").min = stato.dal; renderPiano(); });
+  $("al").addEventListener("change", (e) => { stato.al = e.target.value; renderPiano(); });
+  $("ospiti").addEventListener("change", (e) => { stato.ospiti = e.target.value; renderPiano(); });
+  $("voto").addEventListener("change", (e) => { stato.voto = e.target.value; renderPiano(); });
   $("rotta").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-rotta]");
     if (!b) return;
@@ -320,6 +388,7 @@ async function avvia() {
   stato.storico = await carica("storico.json", []);
   stato.bnb = await carica("bnb.json", null);
   riempiCompagnie();
+  impostaDate();
   collega();
   render();
 }

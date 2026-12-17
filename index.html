@@ -18,6 +18,7 @@
         <span>Roma<b>⇄</b>Catania</span>
       </a>
       <nav aria-label="Sezioni">
+        <a href="#piano">Pianifica</a>
         <a href="#panoramica">Panoramica</a>
         <a href="#calendario">Calendario</a>
         <a href="#statistiche">Statistiche</a>
@@ -52,6 +53,24 @@
 
     <section class="wrap" aria-label="Riepilogo">
       <div class="kpi" id="kpi"></div>
+    </section>
+
+    <section class="wrap block" id="piano">
+      <div class="head">
+        <h2>Pianifica il viaggio</h2>
+        <p>Scegli le date: ti mostro i voli più economici e apro la ricerca dei B&amp;B con le tue date già inserite, ordinata dal prezzo più basso. La tratta è quella scelta in alto: dormi nella città di arrivo.</p>
+      </div>
+      <div class="card">
+        <form class="plan-form" id="piano-form" novalidate>
+          <div class="field"><label class="label" for="dal">Dal (andata)</label><input type="date" id="dal"></div>
+          <div class="field"><label class="label" for="al">Al (ritorno)</label><input type="date" id="al"></div>
+          <div class="field"><label class="label" for="ospiti">Ospiti</label>
+            <select id="ospiti"><option value="1">1 persona</option><option value="2" selected>2 persone</option><option value="3">3 persone</option><option value="4">4 persone</option></select></div>
+          <div class="field"><label class="label" for="voto">Voto minimo B&amp;B</label>
+            <select id="voto"><option value="70">7+</option><option value="80" selected>8+</option><option value="90">9+</option></select></div>
+        </form>
+        <div class="plan-out" id="piano-risultato" aria-live="polite"></div>
+      </div>
     </section>
 
     <section class="wrap block" id="panoramica">

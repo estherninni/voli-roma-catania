@@ -39,6 +39,25 @@ select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='htt
 .alert.error{background:#ffe9e9;border-color:#f0a3a3;color:#8f1111}
 :focus-visible{outline:3px solid #93b4ff;outline-offset:2px}
 
+input[type="date"]{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-width:170px;box-shadow:var(--shadow);font-weight:500}
+
+/* pianifica */
+.plan-form{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:flex-end}
+.plan-out{margin-top:20px}
+.plan-hint{color:var(--muted);margin:0}
+.legs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.leg{border:2px solid var(--bd-t,var(--line));background:var(--bg-t,#f4f6f9);color:var(--fg-t,var(--ink));border-radius:14px;padding:14px 16px}
+.leg small{display:block;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.75rem;opacity:.85}
+.leg strong{display:block;font-size:1.8rem;font-weight:800;letter-spacing:-.02em;margin:4px 0 0;line-height:1.1}
+.leg .l-d{font-weight:600;margin-top:2px}
+.leg .l-s{font-size:.88rem;margin-top:6px;opacity:.9}
+.trip-total{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;margin:16px 0 0;padding:14px 16px;background:var(--brand-soft);border-radius:14px}
+.trip-total b{font-size:1.5rem;letter-spacing:-.02em}
+.plan-bnb{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.plan-bnb h4{margin:0 0 6px;font-size:1.05rem}
+.plan-bnb p{margin:0 0 12px;color:var(--muted);font-size:.92rem}
+.plan-bnb .actions{display:flex;flex-wrap:wrap;gap:10px}
+
 /* kpi */
 .kpi{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:-6px}
 .kpi .k{background:var(--surface);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);border-top:4px solid var(--line)}
@@ -144,14 +163,19 @@ select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='htt
   .kpi{grid-template-columns:1fr 1fr}
   .kpi .k:last-child:nth-child(odd){grid-column:1 / -1}
   .months{--mcol-min:46px}
-  .grid2,.best{grid-template-columns:1fr}
+  .grid2,.best,.legs{grid-template-columns:1fr}
 }
 @media (max-width:640px){
-  nav a{padding:8px 8px;font-size:.85rem}
+  nav{min-width:0;overflow-x:auto;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  nav a{padding:8px 8px;font-size:.82rem;white-space:nowrap}
+  .brand{flex:none}
   .brand span{display:none}
   .hero{padding-top:30px}
   .seg{display:flex;width:100%} .seg button{flex:1;padding:10px 6px;font-size:.88rem}
-  .field,select{width:100%}
+  .field,select,input[type="date"]{width:100%}
+  .plan-form .field{flex:1 1 140px;min-width:0}
+  .plan-form select,.plan-form input[type="date"]{min-width:0}
   .card{padding:14px}
   .cal{gap:4px}
   .day{min-height:54px;padding:4px}
