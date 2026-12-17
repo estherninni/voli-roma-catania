@@ -35,11 +35,14 @@ scripts/aggiorna_prezzi.py       aggiornamento con prezzi reali (da completare)
 
 Il sito parte con **dati di esempio** (`"esempio": true` in `data/prezzi.json`).
 
-1. Scegli un'API di voli con piano gratuito e registra la tua chiave.
-2. Su GitHub: **Settings → Secrets and variables → Actions → New repository secret**, nome `PRICE_API_KEY`.
-3. Completa la funzione `fetch_offerte()` in `scripts/aggiorna_prezzi.py`.
-4. Nella stessa pagina, scheda **Variables**, crea `ABILITA_AGGIORNAMENTO` con valore `true`.
-5. In **Actions → Aggiorna prezzi voli → Run workflow** fai una prova. Poi parte da solo ogni giorno.
+Lo script usa l'**Aviasales Data API di Travelpayouts**: prezzi in cache dalle ricerche degli utenti, quindi indicativi e con qualche giorno vuoto.
+
+1. Registrati su [travelpayouts.com](https://www.travelpayouts.com) e copia l'**API token** dal profilo.
+2. Su GitHub: **Settings → Secrets and variables → Actions → New repository secret**, nome `PRICE_API_KEY`, valore il token.
+3. Nella stessa pagina, scheda **Variables**, crea `ABILITA_AGGIORNAMENTO` con valore `true`.
+4. In **Actions → Aggiorna prezzi voli → Run workflow** fai una prova. Poi parte da solo ogni giorno.
+
+Al primo aggiornamento reale i dati di esempio vengono sostituiti.
 
 ## Aggiungere B&B
 
